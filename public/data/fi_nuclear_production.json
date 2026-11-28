@@ -9,44 +9,14 @@
     "description": "Baseload nuclear power generation across Finnish reactors.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-11-28T16:52:56Z",
+    "updated_at_utc": "2026-11-28T22:47:10Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-11-21T16:00:00Z",
-      "value": 4225.14,
-      "samples": 2
-    },
-    {
-      "timestamp": "2026-11-21T17:00:00Z",
-      "value": 4224.55,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-21T18:00:00Z",
-      "value": 4224.25,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-21T19:00:00Z",
-      "value": 4224.14,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-21T20:00:00Z",
-      "value": 4223.73,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-21T21:00:00Z",
-      "value": 4223.62,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-11-21T22:00:00Z",
-      "value": 4224.09,
-      "samples": 20
+      "value": 4224.44,
+      "samples": 4
     },
     {
       "timestamp": "2026-11-21T23:00:00Z",
@@ -855,8 +825,38 @@
     },
     {
       "timestamp": "2026-11-28T16:00:00Z",
-      "value": 2591.69,
-      "samples": 16
+      "value": 2591.63,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-11-28T17:00:00Z",
+      "value": 2593.77,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-11-28T18:00:00Z",
+      "value": 2598.93,
+      "samples": 18
+    },
+    {
+      "timestamp": "2026-11-28T19:00:00Z",
+      "value": 2598.69,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-11-28T20:00:00Z",
+      "value": 2598.79,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-11-28T21:00:00Z",
+      "value": 2598.37,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-11-28T22:00:00Z",
+      "value": 2598.93,
+      "samples": 14
     }
   ]
 }
