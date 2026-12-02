@@ -9,124 +9,14 @@
     "description": "Cross-border transmission between Finnish Lapland and Norway bidding zone NO4 (+ import to FI, - export to NO4).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-01T06:52:35Z",
+    "updated_at_utc": "2026-12-02T04:28:00Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-11-24T06:00:00Z",
-      "value": -91.03,
-      "samples": 2
-    },
-    {
-      "timestamp": "2026-11-24T07:00:00Z",
-      "value": -83.68,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T08:00:00Z",
-      "value": -81.5,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T09:00:00Z",
-      "value": -82.78,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T10:00:00Z",
-      "value": -82.47,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T11:00:00Z",
-      "value": -76.34,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T12:00:00Z",
-      "value": -78.07,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T13:00:00Z",
-      "value": -78.57,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T14:00:00Z",
-      "value": -79.59,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T15:00:00Z",
-      "value": -81.27,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T16:00:00Z",
-      "value": -74.33,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T17:00:00Z",
-      "value": -80.97,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T18:00:00Z",
-      "value": -79.98,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T19:00:00Z",
-      "value": -78.03,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T20:00:00Z",
-      "value": -78.49,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T21:00:00Z",
-      "value": -84.29,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T22:00:00Z",
-      "value": -91.48,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T23:00:00Z",
-      "value": -105.96,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-25T00:00:00Z",
-      "value": -111.74,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-25T01:00:00Z",
-      "value": -109.51,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-25T02:00:00Z",
-      "value": -100.47,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-25T03:00:00Z",
-      "value": -68.44,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-11-25T04:00:00Z",
-      "value": -55.86,
-      "samples": 20
+      "value": -57.66,
+      "samples": 10
     },
     {
       "timestamp": "2026-11-25T05:00:00Z",
@@ -855,8 +745,118 @@
     },
     {
       "timestamp": "2026-12-01T06:00:00Z",
-      "value": -16.47,
-      "samples": 16
+      "value": -16.32,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T07:00:00Z",
+      "value": -17.33,
+      "samples": 18
+    },
+    {
+      "timestamp": "2026-12-01T08:00:00Z",
+      "value": -18.75,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-01T09:00:00Z",
+      "value": -22.79,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T10:00:00Z",
+      "value": -31.81,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-01T11:00:00Z",
+      "value": -22.24,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-01T12:00:00Z",
+      "value": -17.89,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T13:00:00Z",
+      "value": -17.64,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T14:00:00Z",
+      "value": -17.6,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T15:00:00Z",
+      "value": -24.17,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T16:00:00Z",
+      "value": -29.73,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T17:00:00Z",
+      "value": -40.62,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T18:00:00Z",
+      "value": -36.06,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T19:00:00Z",
+      "value": -34.38,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T20:00:00Z",
+      "value": -32.21,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T21:00:00Z",
+      "value": -37.33,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T22:00:00Z",
+      "value": -32.46,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T23:00:00Z",
+      "value": -40.94,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-02T00:00:00Z",
+      "value": -37.96,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-02T01:00:00Z",
+      "value": -38.42,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-02T02:00:00Z",
+      "value": -38.74,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-02T03:00:00Z",
+      "value": -37.05,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-02T04:00:00Z",
+      "value": -32.99,
+      "samples": 8
     }
   ]
 }

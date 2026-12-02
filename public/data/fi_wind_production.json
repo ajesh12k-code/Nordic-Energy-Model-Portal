@@ -9,124 +9,14 @@
     "description": "Real-time wind power production in Finland for residual load and renewable penetration modeling.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-01T06:52:10Z",
+    "updated_at_utc": "2026-12-02T04:27:38Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-11-24T06:00:00Z",
-      "value": 4514.51,
-      "samples": 2
-    },
-    {
-      "timestamp": "2026-11-24T07:00:00Z",
-      "value": 4260.56,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T08:00:00Z",
-      "value": 4100.89,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T09:00:00Z",
-      "value": 3845.8,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T10:00:00Z",
-      "value": 3546.59,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T11:00:00Z",
-      "value": 3544.25,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T12:00:00Z",
-      "value": 3536.59,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T13:00:00Z",
-      "value": 3627.68,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T14:00:00Z",
-      "value": 3611.46,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T15:00:00Z",
-      "value": 3479.63,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T16:00:00Z",
-      "value": 3577.34,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T17:00:00Z",
-      "value": 3463.33,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T18:00:00Z",
-      "value": 3324.01,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T19:00:00Z",
-      "value": 3194.92,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T20:00:00Z",
-      "value": 3004.53,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T21:00:00Z",
-      "value": 3013.21,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T22:00:00Z",
-      "value": 2985.92,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-24T23:00:00Z",
-      "value": 3185.15,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-25T00:00:00Z",
-      "value": 3154.14,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-25T01:00:00Z",
-      "value": 3176.79,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-25T02:00:00Z",
-      "value": 3374.66,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-25T03:00:00Z",
-      "value": 3561.06,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-11-25T04:00:00Z",
-      "value": 3543.56,
-      "samples": 20
+      "value": 3415.94,
+      "samples": 10
     },
     {
       "timestamp": "2026-11-25T05:00:00Z",
@@ -855,8 +745,118 @@
     },
     {
       "timestamp": "2026-12-01T06:00:00Z",
-      "value": 4557.08,
-      "samples": 16
+      "value": 4565.9,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T07:00:00Z",
+      "value": 4705.45,
+      "samples": 18
+    },
+    {
+      "timestamp": "2026-12-01T08:00:00Z",
+      "value": 4801.5,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-01T09:00:00Z",
+      "value": 4750.17,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T10:00:00Z",
+      "value": 4593.37,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-01T11:00:00Z",
+      "value": 4369.81,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-01T12:00:00Z",
+      "value": 4061.54,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T13:00:00Z",
+      "value": 3559.59,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T14:00:00Z",
+      "value": 3128.55,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T15:00:00Z",
+      "value": 2708.06,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T16:00:00Z",
+      "value": 2466.4,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T17:00:00Z",
+      "value": 1997.76,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T18:00:00Z",
+      "value": 1952.81,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T19:00:00Z",
+      "value": 1772.48,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T20:00:00Z",
+      "value": 1670.2,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T21:00:00Z",
+      "value": 1730.79,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T22:00:00Z",
+      "value": 1928.77,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-01T23:00:00Z",
+      "value": 2073.79,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-02T00:00:00Z",
+      "value": 2442.47,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-02T01:00:00Z",
+      "value": 2957.32,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-02T02:00:00Z",
+      "value": 3462.09,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-02T03:00:00Z",
+      "value": 4003.63,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-02T04:00:00Z",
+      "value": 4352.56,
+      "samples": 8
     }
   ]
 }
