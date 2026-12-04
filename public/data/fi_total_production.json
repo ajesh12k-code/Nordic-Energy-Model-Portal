@@ -9,54 +9,14 @@
     "description": "Total domestic electricity production across all Finnish power plants.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-04T14:48:43Z",
+    "updated_at_utc": "2026-12-04T22:29:47Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-11-27T14:00:00Z",
-      "value": 9215.68,
-      "samples": 3
-    },
-    {
-      "timestamp": "2026-11-27T15:00:00Z",
-      "value": 9074.97,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-27T16:00:00Z",
-      "value": 8992.29,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-27T17:00:00Z",
-      "value": 9078.92,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-27T18:00:00Z",
-      "value": 9312.57,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-27T19:00:00Z",
-      "value": 9559.01,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-27T20:00:00Z",
-      "value": 9902.73,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-27T21:00:00Z",
-      "value": 10289.61,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-11-27T22:00:00Z",
-      "value": 10757.74,
-      "samples": 20
+      "value": 10819.31,
+      "samples": 10
     },
     {
       "timestamp": "2026-11-27T23:00:00Z",
@@ -855,8 +815,48 @@
     },
     {
       "timestamp": "2026-12-04T14:00:00Z",
-      "value": 11749.42,
-      "samples": 15
+      "value": 11729.13,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-04T15:00:00Z",
+      "value": 11830.42,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-04T16:00:00Z",
+      "value": 11880.65,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-04T17:00:00Z",
+      "value": 12169.75,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-04T18:00:00Z",
+      "value": 11950.65,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-04T19:00:00Z",
+      "value": 11872.2,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-04T20:00:00Z",
+      "value": 11731.16,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-04T21:00:00Z",
+      "value": 11326.17,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-04T22:00:00Z",
+      "value": 10915.92,
+      "samples": 8
     }
   ]
 }

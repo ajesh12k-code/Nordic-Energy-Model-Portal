@@ -9,51 +9,11 @@
     "description": "Hourly gross electricity consumption across Western (DK1) and Eastern (DK2) Denmark via Energinet.",
     "license": "Energinet / Nord Pool Open Data (CC BY 4.0)",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-04T14:49:22Z",
+    "updated_at_utc": "2026-12-04T22:30:21Z",
     "record_count": 168,
     "file_path": "data/dk_electricity_consumption.json"
   },
   "data": [
-    {
-      "timestamp": "2026-11-27T13:00:00Z",
-      "value": 5824.2,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-11-27T14:00:00Z",
-      "value": 5839.46,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-11-27T15:00:00Z",
-      "value": 5910.66,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-11-27T16:00:00Z",
-      "value": 6055.43,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-11-27T17:00:00Z",
-      "value": 5755.6,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-11-27T18:00:00Z",
-      "value": 5494.21,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-11-27T19:00:00Z",
-      "value": 5392.6,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-11-27T20:00:00Z",
-      "value": 5251.95,
-      "samples": 24
-    },
     {
       "timestamp": "2026-11-27T21:00:00Z",
       "value": 5108.08,
@@ -852,6 +812,46 @@
     {
       "timestamp": "2026-12-04T12:00:00Z",
       "value": 5451.23,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-04T13:00:00Z",
+      "value": 5236.87,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-04T14:00:00Z",
+      "value": 5125.29,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-04T15:00:00Z",
+      "value": 5299.52,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-04T16:00:00Z",
+      "value": 5460.65,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-04T17:00:00Z",
+      "value": 5279.74,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-04T18:00:00Z",
+      "value": 4979.39,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-04T19:00:00Z",
+      "value": 4779.0,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-04T20:00:00Z",
+      "value": 4682.46,
       "samples": 24
     }
   ]
