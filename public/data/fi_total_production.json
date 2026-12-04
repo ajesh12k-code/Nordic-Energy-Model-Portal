@@ -9,134 +9,14 @@
     "description": "Total domestic electricity production across all Finnish power plants.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-03T05:00:59Z",
-    "record_count": 168
+    "updated_at_utc": "2026-12-04T05:56:35Z",
+    "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-11-26T05:00:00Z",
-      "value": 12457.37,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-11-26T06:00:00Z",
-      "value": 12711.24,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-26T07:00:00Z",
-      "value": 12760.8,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-26T08:00:00Z",
-      "value": 12545.0,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-26T09:00:00Z",
-      "value": 12322.33,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-26T10:00:00Z",
-      "value": 12008.64,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-26T11:00:00Z",
-      "value": 12137.65,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-26T12:00:00Z",
-      "value": 12171.38,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-26T13:00:00Z",
-      "value": 12657.69,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-26T14:00:00Z",
-      "value": 12965.36,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-26T15:00:00Z",
-      "value": 12941.45,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-26T16:00:00Z",
-      "value": 12955.26,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-26T17:00:00Z",
-      "value": 12788.07,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-26T18:00:00Z",
-      "value": 12402.27,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-26T19:00:00Z",
-      "value": 12040.02,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-26T20:00:00Z",
-      "value": 11769.89,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-26T21:00:00Z",
-      "value": 11567.81,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-11-26T22:00:00Z",
-      "value": 11243.94,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-26T23:00:00Z",
-      "value": 11218.37,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-27T00:00:00Z",
-      "value": 11103.32,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-27T01:00:00Z",
-      "value": 11015.75,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-27T02:00:00Z",
-      "value": 10744.68,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-27T03:00:00Z",
-      "value": 10350.65,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-27T04:00:00Z",
-      "value": 10273.06,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-11-27T05:00:00Z",
-      "value": 10340.03,
-      "samples": 20
+      "value": 10087.6,
+      "samples": 1
     },
     {
       "timestamp": "2026-11-27T06:00:00Z",
@@ -850,8 +730,133 @@
     },
     {
       "timestamp": "2026-12-03T04:00:00Z",
-      "value": 9125.03,
+      "value": 9129.72,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-03T05:00:00Z",
+      "value": 9265.1,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-03T06:00:00Z",
+      "value": 9594.6,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-03T07:00:00Z",
+      "value": 9680.35,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-03T08:00:00Z",
+      "value": 9846.97,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-03T09:00:00Z",
+      "value": 10285.94,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-03T10:00:00Z",
+      "value": 10376.73,
       "samples": 19
+    },
+    {
+      "timestamp": "2026-12-03T11:00:00Z",
+      "value": 10475.04,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-03T12:00:00Z",
+      "value": 10469.9,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-03T13:00:00Z",
+      "value": 10729.44,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-03T14:00:00Z",
+      "value": 10915.34,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-03T15:00:00Z",
+      "value": 10954.09,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-03T16:00:00Z",
+      "value": 10724.22,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-03T17:00:00Z",
+      "value": 10710.44,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-03T18:00:00Z",
+      "value": 10354.53,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-03T19:00:00Z",
+      "value": 10204.03,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-03T20:00:00Z",
+      "value": 10099.48,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-03T21:00:00Z",
+      "value": 9909.09,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-03T22:00:00Z",
+      "value": 9471.36,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-03T23:00:00Z",
+      "value": 9498.34,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-04T00:00:00Z",
+      "value": 9291.53,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-04T01:00:00Z",
+      "value": 9056.61,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-04T02:00:00Z",
+      "value": 9078.9,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-04T03:00:00Z",
+      "value": 9256.86,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-04T04:00:00Z",
+      "value": 9632.76,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-04T05:00:00Z",
+      "value": 9954.36,
+      "samples": 17
     }
   ]
 }
