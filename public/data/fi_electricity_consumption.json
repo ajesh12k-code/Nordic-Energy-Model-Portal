@@ -9,64 +9,14 @@
     "description": "Total electricity consumption in Finland calculated from production and cross-border import/export.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-05T04:21:07Z",
+    "updated_at_utc": "2026-12-05T14:20:53Z",
     "record_count": 168
   },
   "data": [
     {
-      "timestamp": "2026-11-28T04:00:00Z",
-      "value": 12002.05,
-      "samples": 2
-    },
-    {
-      "timestamp": "2026-11-28T05:00:00Z",
-      "value": 12069.9,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-11-28T06:00:00Z",
-      "value": 12379.45,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-11-28T07:00:00Z",
-      "value": 12552.15,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-11-28T08:00:00Z",
-      "value": 12538.72,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-11-28T09:00:00Z",
-      "value": 12305.7,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-11-28T10:00:00Z",
-      "value": 12136.08,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-11-28T11:00:00Z",
-      "value": 12072.5,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-11-28T12:00:00Z",
-      "value": 11911.08,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-11-28T13:00:00Z",
-      "value": 12111.73,
-      "samples": 4
-    },
-    {
       "timestamp": "2026-11-28T14:00:00Z",
-      "value": 12255.0,
-      "samples": 4
+      "value": 12242.65,
+      "samples": 2
     },
     {
       "timestamp": "2026-11-28T15:00:00Z",
@@ -851,6 +801,56 @@
     {
       "timestamp": "2026-12-05T03:00:00Z",
       "value": 11173.67,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-05T04:00:00Z",
+      "value": 11192.4,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-05T05:00:00Z",
+      "value": 11316.9,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-05T06:00:00Z",
+      "value": 11566.98,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-05T07:00:00Z",
+      "value": 11794.42,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-05T08:00:00Z",
+      "value": 11929.05,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-05T09:00:00Z",
+      "value": 11955.98,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-05T10:00:00Z",
+      "value": 11989.92,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-05T11:00:00Z",
+      "value": 12104.33,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-05T12:00:00Z",
+      "value": 12150.17,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-05T13:00:00Z",
+      "value": 12487.88,
       "samples": 4
     }
   ]

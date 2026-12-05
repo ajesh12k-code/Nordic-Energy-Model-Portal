@@ -9,61 +9,11 @@
     "description": "Combined Danish onshore and offshore wind turbine electricity generation via Energinet.",
     "license": "Energinet / Nord Pool Open Data (CC BY 4.0)",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-05T04:21:44Z",
+    "updated_at_utc": "2026-12-05T14:21:30Z",
     "record_count": 168,
     "file_path": "data/dk_wind_production.json"
   },
   "data": [
-    {
-      "timestamp": "2026-11-28T03:00:00Z",
-      "value": 3360.42,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-11-28T04:00:00Z",
-      "value": 3426.85,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-11-28T05:00:00Z",
-      "value": 3321.47,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-11-28T06:00:00Z",
-      "value": 3475.0,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-11-28T07:00:00Z",
-      "value": 3813.29,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-11-28T08:00:00Z",
-      "value": 4212.46,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-11-28T09:00:00Z",
-      "value": 4541.24,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-11-28T10:00:00Z",
-      "value": 4889.23,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-11-28T11:00:00Z",
-      "value": 4984.63,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-11-28T12:00:00Z",
-      "value": 4906.91,
-      "samples": 24
-    },
     {
       "timestamp": "2026-11-28T13:00:00Z",
       "value": 4916.94,
@@ -852,6 +802,56 @@
     {
       "timestamp": "2026-12-05T02:00:00Z",
       "value": 839.66,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-05T03:00:00Z",
+      "value": 801.88,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-05T04:00:00Z",
+      "value": 758.9,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-05T05:00:00Z",
+      "value": 805.6,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-05T06:00:00Z",
+      "value": 870.16,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-05T07:00:00Z",
+      "value": 1046.06,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-05T08:00:00Z",
+      "value": 1258.7,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-05T09:00:00Z",
+      "value": 1457.75,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-05T10:00:00Z",
+      "value": 1533.14,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-05T11:00:00Z",
+      "value": 1565.89,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-05T12:00:00Z",
+      "value": 1552.5,
       "samples": 24
     }
   ]

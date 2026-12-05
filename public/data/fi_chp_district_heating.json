@@ -9,64 +9,14 @@
     "description": "Combined heat and power electricity produced alongside municipal district heating.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-05T04:21:22Z",
+    "updated_at_utc": "2026-12-05T14:21:07Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-11-28T04:00:00Z",
-      "value": 690.52,
-      "samples": 12
-    },
-    {
-      "timestamp": "2026-11-28T05:00:00Z",
-      "value": 699.18,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-28T06:00:00Z",
-      "value": 700.79,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-28T07:00:00Z",
-      "value": 713.43,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-28T08:00:00Z",
-      "value": 718.71,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-28T09:00:00Z",
-      "value": 743.86,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-28T10:00:00Z",
-      "value": 746.28,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-28T11:00:00Z",
-      "value": 739.36,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-28T12:00:00Z",
-      "value": 730.05,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-28T13:00:00Z",
-      "value": 731.57,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-11-28T14:00:00Z",
-      "value": 764.47,
-      "samples": 20
+      "value": 771.23,
+      "samples": 12
     },
     {
       "timestamp": "2026-11-28T15:00:00Z",
@@ -855,7 +805,57 @@
     },
     {
       "timestamp": "2026-12-05T04:00:00Z",
-      "value": 192.76,
+      "value": 196.13,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-05T05:00:00Z",
+      "value": 205.92,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-05T06:00:00Z",
+      "value": 241.11,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-05T07:00:00Z",
+      "value": 216.05,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-05T08:00:00Z",
+      "value": 194.58,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-05T09:00:00Z",
+      "value": 218.2,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-05T10:00:00Z",
+      "value": 229.75,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-05T11:00:00Z",
+      "value": 180.13,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-05T12:00:00Z",
+      "value": 178.1,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-05T13:00:00Z",
+      "value": 179.94,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-05T14:00:00Z",
+      "value": 178.49,
       "samples": 5
     }
   ]
