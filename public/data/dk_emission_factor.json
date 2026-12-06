@@ -9,36 +9,11 @@
     "description": "Hourly grid CO2 emission intensity in Denmark averaged across DK1 and DK2 via Energinet.",
     "license": "Energinet / Nord Pool Open Data (CC BY 4.0)",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-05T22:19:01Z",
+    "updated_at_utc": "2026-12-06T03:57:10Z",
     "record_count": 168,
     "file_path": "data/dk_emission_factor.json"
   },
   "data": [
-    {
-      "timestamp": "2026-11-28T21:00:00Z",
-      "value": 22.5,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-11-28T22:00:00Z",
-      "value": 24.25,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-11-28T23:00:00Z",
-      "value": 23.96,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-11-29T00:00:00Z",
-      "value": 28.17,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-11-29T01:00:00Z",
-      "value": 33.54,
-      "samples": 24
-    },
     {
       "timestamp": "2026-11-29T02:00:00Z",
       "value": 32.54,
@@ -852,6 +827,31 @@
     {
       "timestamp": "2026-12-05T20:00:00Z",
       "value": 64.21,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-05T21:00:00Z",
+      "value": 65.33,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-05T22:00:00Z",
+      "value": 66.58,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-05T23:00:00Z",
+      "value": 68.92,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-06T00:00:00Z",
+      "value": 67.5,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-06T01:00:00Z",
+      "value": 74.71,
       "samples": 24
     }
   ]

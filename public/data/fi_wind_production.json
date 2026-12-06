@@ -9,39 +9,14 @@
     "description": "Real-time wind power production in Finland for residual load and renewable penetration modeling.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-05T22:18:30Z",
+    "updated_at_utc": "2026-12-06T03:56:36Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-11-28T22:00:00Z",
-      "value": 4767.74,
-      "samples": 12
-    },
-    {
-      "timestamp": "2026-11-28T23:00:00Z",
-      "value": 5111.63,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-29T00:00:00Z",
-      "value": 5170.21,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-29T01:00:00Z",
-      "value": 5120.2,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-29T02:00:00Z",
-      "value": 5022.72,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-11-29T03:00:00Z",
-      "value": 4867.05,
-      "samples": 20
+      "value": 4834.9,
+      "samples": 1
     },
     {
       "timestamp": "2026-11-29T04:00:00Z",
@@ -855,8 +830,33 @@
     },
     {
       "timestamp": "2026-12-05T22:00:00Z",
-      "value": 5573.43,
-      "samples": 5
+      "value": 5554.17,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-05T23:00:00Z",
+      "value": 5608.73,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-06T00:00:00Z",
+      "value": 5809.09,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-06T01:00:00Z",
+      "value": 5531.74,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-06T02:00:00Z",
+      "value": 5484.79,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-06T03:00:00Z",
+      "value": 5506.41,
+      "samples": 18
     }
   ]
 }

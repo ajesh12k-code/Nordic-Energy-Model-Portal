@@ -9,40 +9,10 @@
     "description": "Total electricity consumption in Finland calculated from production and cross-border import/export.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-05T22:18:23Z",
+    "updated_at_utc": "2026-12-06T03:56:30Z",
     "record_count": 168
   },
   "data": [
-    {
-      "timestamp": "2026-11-28T22:00:00Z",
-      "value": 11350.5,
-      "samples": 2
-    },
-    {
-      "timestamp": "2026-11-28T23:00:00Z",
-      "value": 11315.22,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-11-29T00:00:00Z",
-      "value": 10987.0,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-11-29T01:00:00Z",
-      "value": 10881.33,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-11-29T02:00:00Z",
-      "value": 10774.1,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-11-29T03:00:00Z",
-      "value": 10750.95,
-      "samples": 4
-    },
     {
       "timestamp": "2026-11-29T04:00:00Z",
       "value": 10815.33,
@@ -852,6 +822,36 @@
       "timestamp": "2026-12-05T21:00:00Z",
       "value": 11863.73,
       "samples": 4
+    },
+    {
+      "timestamp": "2026-12-05T22:00:00Z",
+      "value": 11551.1,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-05T23:00:00Z",
+      "value": 11114.88,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-06T00:00:00Z",
+      "value": 10878.42,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-06T01:00:00Z",
+      "value": 10791.0,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-06T02:00:00Z",
+      "value": 10665.97,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-06T03:00:00Z",
+      "value": 10712.03,
+      "samples": 3
     }
   ]
 }
