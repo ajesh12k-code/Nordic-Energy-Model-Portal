@@ -9,44 +9,14 @@
     "description": "Cross-border AC transmission between Finland and Sweden bidding zone SE1 (+ import to FI, - export to SE1).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-06T21:53:08Z",
+    "updated_at_utc": "2026-12-07T03:29:35Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-11-29T21:00:00Z",
-      "value": -1657.79,
-      "samples": 1
-    },
-    {
-      "timestamp": "2026-11-29T22:00:00Z",
-      "value": -1719.01,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-29T23:00:00Z",
-      "value": -1745.55,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-30T00:00:00Z",
-      "value": -1754.66,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-30T01:00:00Z",
-      "value": -1787.56,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-30T02:00:00Z",
-      "value": -1708.27,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-11-30T03:00:00Z",
-      "value": -1697.23,
-      "samples": 20
+      "value": -1713.02,
+      "samples": 10
     },
     {
       "timestamp": "2026-11-30T04:00:00Z",
@@ -855,8 +825,38 @@
     },
     {
       "timestamp": "2026-12-06T21:00:00Z",
-      "value": -559.01,
-      "samples": 17
+      "value": -602.73,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-06T22:00:00Z",
+      "value": -786.49,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-06T23:00:00Z",
+      "value": 486.85,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-07T00:00:00Z",
+      "value": 640.13,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-07T01:00:00Z",
+      "value": 907.04,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-07T02:00:00Z",
+      "value": 842.02,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-07T03:00:00Z",
+      "value": 841.12,
+      "samples": 9
     }
   ]
 }
