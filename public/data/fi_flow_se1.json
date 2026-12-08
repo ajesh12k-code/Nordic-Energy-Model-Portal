@@ -9,69 +9,14 @@
     "description": "Cross-border AC transmission between Finland and Sweden bidding zone SE1 (+ import to FI, - export to SE1).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-08T05:00:45Z",
-    "record_count": 168
+    "updated_at_utc": "2026-12-08T16:42:21Z",
+    "record_count": 167
   },
   "data": [
     {
-      "timestamp": "2026-12-01T05:00:00Z",
-      "value": -1720.2,
-      "samples": 18
-    },
-    {
-      "timestamp": "2026-12-01T06:00:00Z",
-      "value": -1711.2,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-01T07:00:00Z",
-      "value": -1753.45,
-      "samples": 18
-    },
-    {
-      "timestamp": "2026-12-01T08:00:00Z",
-      "value": -1626.54,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-12-01T09:00:00Z",
-      "value": -1620.24,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-01T10:00:00Z",
-      "value": -1676.05,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-12-01T11:00:00Z",
-      "value": -1806.3,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-12-01T12:00:00Z",
-      "value": -1678.31,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-01T13:00:00Z",
-      "value": -1694.65,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-01T14:00:00Z",
-      "value": -1731.67,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-01T15:00:00Z",
-      "value": -1761.63,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-01T16:00:00Z",
-      "value": -1612.11,
-      "samples": 20
+      "value": -1694.94,
+      "samples": 5
     },
     {
       "timestamp": "2026-12-01T17:00:00Z",
@@ -850,8 +795,58 @@
     },
     {
       "timestamp": "2026-12-08T04:00:00Z",
-      "value": -406.85,
-      "samples": 19
+      "value": -420.64,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T05:00:00Z",
+      "value": -666.92,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T06:00:00Z",
+      "value": -844.47,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T07:00:00Z",
+      "value": -1277.63,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T08:00:00Z",
+      "value": -825.38,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T09:00:00Z",
+      "value": -638.5,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T10:00:00Z",
+      "value": -698.78,
+      "samples": 18
+    },
+    {
+      "timestamp": "2026-12-08T11:00:00Z",
+      "value": -696.01,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T12:00:00Z",
+      "value": -814.22,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T13:00:00Z",
+      "value": -674.5,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T14:00:00Z",
+      "value": -638.86,
+      "samples": 14
     }
   ]
 }

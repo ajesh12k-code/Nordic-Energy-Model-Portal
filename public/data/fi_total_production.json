@@ -9,69 +9,14 @@
     "description": "Total domestic electricity production across all Finnish power plants.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-08T05:00:24Z",
-    "record_count": 168
+    "updated_at_utc": "2026-12-08T16:42:00Z",
+    "record_count": 167
   },
   "data": [
     {
-      "timestamp": "2026-12-01T05:00:00Z",
-      "value": 9899.47,
-      "samples": 18
-    },
-    {
-      "timestamp": "2026-12-01T06:00:00Z",
-      "value": 10506.94,
-      "samples": 18
-    },
-    {
-      "timestamp": "2026-12-01T07:00:00Z",
-      "value": 10716.82,
-      "samples": 17
-    },
-    {
-      "timestamp": "2026-12-01T08:00:00Z",
-      "value": 10821.93,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-12-01T09:00:00Z",
-      "value": 10803.87,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-01T10:00:00Z",
-      "value": 10696.39,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-12-01T11:00:00Z",
-      "value": 10494.44,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-12-01T12:00:00Z",
-      "value": 10335.35,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-01T13:00:00Z",
-      "value": 10230.45,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-01T14:00:00Z",
-      "value": 9999.92,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-01T15:00:00Z",
-      "value": 9721.57,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-01T16:00:00Z",
-      "value": 9407.71,
-      "samples": 20
+      "value": 9285.61,
+      "samples": 6
     },
     {
       "timestamp": "2026-12-01T17:00:00Z",
@@ -850,8 +795,58 @@
     },
     {
       "timestamp": "2026-12-08T04:00:00Z",
-      "value": 11561.25,
-      "samples": 19
+      "value": 11560.74,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T05:00:00Z",
+      "value": 11869.85,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T06:00:00Z",
+      "value": 12030.71,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T07:00:00Z",
+      "value": 11810.09,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T08:00:00Z",
+      "value": 12062.1,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T09:00:00Z",
+      "value": 12423.69,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T10:00:00Z",
+      "value": 12401.04,
+      "samples": 18
+    },
+    {
+      "timestamp": "2026-12-08T11:00:00Z",
+      "value": 12345.11,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T12:00:00Z",
+      "value": 12272.88,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T13:00:00Z",
+      "value": 12481.01,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T14:00:00Z",
+      "value": 12593.93,
+      "samples": 13
     }
   ]
 }
