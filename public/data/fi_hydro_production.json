@@ -9,84 +9,14 @@
     "description": "Real-time hydro power generation in Finland providing flexible dispatch and frequency balancing.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-07T15:18:02Z",
-    "record_count": 169
+    "updated_at_utc": "2026-12-08T05:00:34Z",
+    "record_count": 168
   },
   "data": [
     {
-      "timestamp": "2026-11-30T15:00:00Z",
-      "value": 1972.61,
-      "samples": 14
-    },
-    {
-      "timestamp": "2026-11-30T16:00:00Z",
-      "value": 1943.22,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-30T17:00:00Z",
-      "value": 1892.18,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-30T18:00:00Z",
-      "value": 1832.1,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-30T19:00:00Z",
-      "value": 1689.61,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-30T20:00:00Z",
-      "value": 1687.66,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-30T21:00:00Z",
-      "value": 1586.55,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-30T22:00:00Z",
-      "value": 1478.07,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-11-30T23:00:00Z",
-      "value": 1244.39,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-01T00:00:00Z",
-      "value": 1200.8,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-01T01:00:00Z",
-      "value": 1118.61,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-01T02:00:00Z",
-      "value": 1168.88,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-01T03:00:00Z",
-      "value": 1145.45,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-01T04:00:00Z",
-      "value": 1251.96,
-      "samples": 19
-    },
-    {
       "timestamp": "2026-12-01T05:00:00Z",
-      "value": 1524.05,
-      "samples": 19
+      "value": 1535.92,
+      "samples": 18
     },
     {
       "timestamp": "2026-12-01T06:00:00Z",
@@ -855,8 +785,73 @@
     },
     {
       "timestamp": "2026-12-07T15:00:00Z",
-      "value": 1598.72,
-      "samples": 5
+      "value": 1611.9,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-07T16:00:00Z",
+      "value": 1629.47,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-07T17:00:00Z",
+      "value": 1665.58,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-07T18:00:00Z",
+      "value": 1727.58,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-07T19:00:00Z",
+      "value": 1773.83,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-07T20:00:00Z",
+      "value": 1871.58,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-07T21:00:00Z",
+      "value": 1777.65,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-07T22:00:00Z",
+      "value": 1696.45,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-07T23:00:00Z",
+      "value": 1469.65,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T00:00:00Z",
+      "value": 1354.06,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T01:00:00Z",
+      "value": 1316.8,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T02:00:00Z",
+      "value": 1334.01,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T03:00:00Z",
+      "value": 1381.97,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-08T04:00:00Z",
+      "value": 1537.89,
+      "samples": 19
     }
   ]
 }
