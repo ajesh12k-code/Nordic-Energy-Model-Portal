@@ -9,81 +9,11 @@
     "description": "Hourly grid CO2 emission intensity in Denmark averaged across DK1 and DK2 via Energinet.",
     "license": "Energinet / Nord Pool Open Data (CC BY 4.0)",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-09T02:37:46Z",
+    "updated_at_utc": "2026-12-09T16:40:55Z",
     "record_count": 168,
     "file_path": "data/dk_emission_factor.json"
   },
   "data": [
-    {
-      "timestamp": "2026-12-02T01:00:00Z",
-      "value": 23.71,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T02:00:00Z",
-      "value": 23.08,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T03:00:00Z",
-      "value": 22.29,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T04:00:00Z",
-      "value": 22.75,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T05:00:00Z",
-      "value": 25.54,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T06:00:00Z",
-      "value": 28.29,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T07:00:00Z",
-      "value": 44.83,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T08:00:00Z",
-      "value": 50.67,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T09:00:00Z",
-      "value": 52.33,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T10:00:00Z",
-      "value": 45.38,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T11:00:00Z",
-      "value": 51.96,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T12:00:00Z",
-      "value": 48.08,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T13:00:00Z",
-      "value": 45.58,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T14:00:00Z",
-      "value": 59.58,
-      "samples": 24
-    },
     {
       "timestamp": "2026-12-02T15:00:00Z",
       "value": 50.83,
@@ -852,6 +782,76 @@
     {
       "timestamp": "2026-12-09T00:00:00Z",
       "value": 95.54,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T01:00:00Z",
+      "value": 109.62,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T02:00:00Z",
+      "value": 118.29,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T03:00:00Z",
+      "value": 123.67,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T04:00:00Z",
+      "value": 112.54,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T05:00:00Z",
+      "value": 119.67,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T06:00:00Z",
+      "value": 102.54,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T07:00:00Z",
+      "value": 113.23,
+      "samples": 22
+    },
+    {
+      "timestamp": "2026-12-09T08:00:00Z",
+      "value": 107.12,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T09:00:00Z",
+      "value": 106.5,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T10:00:00Z",
+      "value": 113.67,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T11:00:00Z",
+      "value": 113.92,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T12:00:00Z",
+      "value": 122.54,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T13:00:00Z",
+      "value": 128.79,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T14:00:00Z",
+      "value": 135.08,
       "samples": 24
     }
   ]
