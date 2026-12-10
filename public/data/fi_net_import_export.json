@@ -9,84 +9,14 @@
     "description": "Real-time net cross-border electricity exchange (+ indicates net import into Finland; - indicates net export).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-09T16:40:34Z",
+    "updated_at_utc": "2026-12-10T06:53:13Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-02T16:00:00Z",
-      "value": -1085.26,
-      "samples": 6
-    },
-    {
-      "timestamp": "2026-12-02T17:00:00Z",
-      "value": -1154.47,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-02T18:00:00Z",
-      "value": -1782.24,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-02T19:00:00Z",
-      "value": -1698.83,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-02T20:00:00Z",
-      "value": -1689.16,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-02T21:00:00Z",
-      "value": -1804.16,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-02T22:00:00Z",
-      "value": -1602.85,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-02T23:00:00Z",
-      "value": -1748.19,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T00:00:00Z",
-      "value": -1735.54,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T01:00:00Z",
-      "value": -2143.53,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T02:00:00Z",
-      "value": -2052.19,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T03:00:00Z",
-      "value": -1936.97,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T04:00:00Z",
-      "value": -1993.78,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T05:00:00Z",
-      "value": -2121.02,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-03T06:00:00Z",
-      "value": -1839.91,
-      "samples": 20
+      "value": -1911.17,
+      "samples": 2
     },
     {
       "timestamp": "2026-12-03T07:00:00Z",
@@ -855,8 +785,78 @@
     },
     {
       "timestamp": "2026-12-09T16:00:00Z",
-      "value": -1316.06,
-      "samples": 12
+      "value": -1285.04,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-09T17:00:00Z",
+      "value": -1135.63,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-09T18:00:00Z",
+      "value": -1451.25,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-09T19:00:00Z",
+      "value": -1038.16,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-09T20:00:00Z",
+      "value": -1279.14,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-09T21:00:00Z",
+      "value": -337.05,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-09T22:00:00Z",
+      "value": -199.7,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-09T23:00:00Z",
+      "value": 206.67,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-10T00:00:00Z",
+      "value": 537.99,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-10T01:00:00Z",
+      "value": 603.51,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-10T02:00:00Z",
+      "value": 596.48,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-10T03:00:00Z",
+      "value": 503.92,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-10T04:00:00Z",
+      "value": 134.2,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-10T05:00:00Z",
+      "value": 395.03,
+      "samples": 18
+    },
+    {
+      "timestamp": "2026-12-10T06:00:00Z",
+      "value": 256.06,
+      "samples": 16
     }
   ]
 }

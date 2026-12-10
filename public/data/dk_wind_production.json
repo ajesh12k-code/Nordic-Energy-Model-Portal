@@ -9,81 +9,11 @@
     "description": "Combined Danish onshore and offshore wind turbine electricity generation via Energinet.",
     "license": "Energinet / Nord Pool Open Data (CC BY 4.0)",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-09T16:40:52Z",
+    "updated_at_utc": "2026-12-10T06:53:32Z",
     "record_count": 168,
     "file_path": "data/dk_wind_production.json"
   },
   "data": [
-    {
-      "timestamp": "2026-12-02T15:00:00Z",
-      "value": 3521.33,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T16:00:00Z",
-      "value": 3448.0,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T17:00:00Z",
-      "value": 3400.52,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T18:00:00Z",
-      "value": 3514.65,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T19:00:00Z",
-      "value": 3577.27,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T20:00:00Z",
-      "value": 3509.15,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T21:00:00Z",
-      "value": 3307.73,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T22:00:00Z",
-      "value": 2964.95,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-02T23:00:00Z",
-      "value": 2721.75,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-03T00:00:00Z",
-      "value": 2781.12,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-03T01:00:00Z",
-      "value": 2711.71,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-03T02:00:00Z",
-      "value": 2610.28,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-03T03:00:00Z",
-      "value": 2547.02,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-03T04:00:00Z",
-      "value": 2448.49,
-      "samples": 24
-    },
     {
       "timestamp": "2026-12-03T05:00:00Z",
       "value": 2135.64,
@@ -852,6 +782,76 @@
     {
       "timestamp": "2026-12-09T14:00:00Z",
       "value": 3204.19,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T15:00:00Z",
+      "value": 2938.32,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T16:00:00Z",
+      "value": 2798.48,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T17:00:00Z",
+      "value": 2940.97,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T18:00:00Z",
+      "value": 3183.63,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T19:00:00Z",
+      "value": 3618.19,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T20:00:00Z",
+      "value": 4054.9,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T21:00:00Z",
+      "value": 4683.02,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T22:00:00Z",
+      "value": 5401.26,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-09T23:00:00Z",
+      "value": 5980.56,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-10T00:00:00Z",
+      "value": 6130.47,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-10T01:00:00Z",
+      "value": 6305.13,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-10T02:00:00Z",
+      "value": 6351.53,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-10T03:00:00Z",
+      "value": 6020.0,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-10T04:00:00Z",
+      "value": 5381.28,
       "samples": 24
     }
   ]
