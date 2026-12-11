@@ -9,104 +9,14 @@
     "description": "Subsea EstLink 1 & 2 HVDC transmission between Finland and Estonia (+ import to FI, - export to EE).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-10T06:53:26Z",
+    "updated_at_utc": "2026-12-11T00:10:17Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-03T06:00:00Z",
-      "value": 1030.08,
-      "samples": 2
-    },
-    {
-      "timestamp": "2026-12-03T07:00:00Z",
-      "value": 1029.15,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T08:00:00Z",
-      "value": 1029.9,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T09:00:00Z",
-      "value": 1029.48,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T10:00:00Z",
-      "value": 1028.9,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T11:00:00Z",
-      "value": 1020.6,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T12:00:00Z",
-      "value": 1028.49,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T13:00:00Z",
-      "value": 1030.11,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T14:00:00Z",
-      "value": 1025.71,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T15:00:00Z",
-      "value": 1029.65,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T16:00:00Z",
-      "value": 1020.48,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T17:00:00Z",
-      "value": 1030.33,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T18:00:00Z",
-      "value": 1013.52,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T19:00:00Z",
-      "value": 1017.32,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T20:00:00Z",
-      "value": 1012.11,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T21:00:00Z",
-      "value": 1011.54,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T22:00:00Z",
-      "value": 1007.1,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-03T23:00:00Z",
-      "value": 1030.25,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-04T00:00:00Z",
-      "value": 1028.51,
-      "samples": 20
+      "value": 1028.05,
+      "samples": 16
     },
     {
       "timestamp": "2026-12-04T01:00:00Z",
@@ -855,8 +765,98 @@
     },
     {
       "timestamp": "2026-12-10T06:00:00Z",
-      "value": 1028.61,
-      "samples": 16
+      "value": 1028.93,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-10T07:00:00Z",
+      "value": 1026.66,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-10T08:00:00Z",
+      "value": 1028.39,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-10T09:00:00Z",
+      "value": 1024.71,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-10T10:00:00Z",
+      "value": 1022.13,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-10T11:00:00Z",
+      "value": 1021.73,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-10T12:00:00Z",
+      "value": 1021.9,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-10T13:00:00Z",
+      "value": 1025.83,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-10T14:00:00Z",
+      "value": 1006.26,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-10T15:00:00Z",
+      "value": 1026.47,
+      "samples": 18
+    },
+    {
+      "timestamp": "2026-12-10T16:00:00Z",
+      "value": 1001.2,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-10T17:00:00Z",
+      "value": 1025.5,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-10T18:00:00Z",
+      "value": 1020.12,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-10T19:00:00Z",
+      "value": 1009.1,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-10T20:00:00Z",
+      "value": 1027.13,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-10T21:00:00Z",
+      "value": 1013.25,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-10T22:00:00Z",
+      "value": 1010.35,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-10T23:00:00Z",
+      "value": 979.32,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-11T00:00:00Z",
+      "value": 1000.29,
+      "samples": 2
     }
   ]
 }
