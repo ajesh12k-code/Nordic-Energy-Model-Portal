@@ -9,91 +9,11 @@
     "description": "Hourly gross electricity consumption across Western (DK1) and Eastern (DK2) Denmark via Energinet.",
     "license": "Energinet / Nord Pool Open Data (CC BY 4.0)",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-11T15:03:31Z",
+    "updated_at_utc": "2026-12-12T07:43:34Z",
     "record_count": 168,
     "file_path": "data/dk_electricity_consumption.json"
   },
   "data": [
-    {
-      "timestamp": "2026-12-04T14:00:00Z",
-      "value": 5125.29,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-04T15:00:00Z",
-      "value": 5299.52,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-04T16:00:00Z",
-      "value": 5460.65,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-04T17:00:00Z",
-      "value": 5279.74,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-04T18:00:00Z",
-      "value": 4979.39,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-04T19:00:00Z",
-      "value": 4779.0,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-04T20:00:00Z",
-      "value": 4682.46,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-04T21:00:00Z",
-      "value": 4577.94,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-04T22:00:00Z",
-      "value": 4592.23,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-04T23:00:00Z",
-      "value": 4924.03,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-05T00:00:00Z",
-      "value": 5141.77,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-05T01:00:00Z",
-      "value": 5180.59,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-05T02:00:00Z",
-      "value": 5222.65,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-05T03:00:00Z",
-      "value": 5007.93,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-05T04:00:00Z",
-      "value": 4628.62,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-05T05:00:00Z",
-      "value": 4319.29,
-      "samples": 24
-    },
     {
       "timestamp": "2026-12-05T06:00:00Z",
       "value": 4503.62,
@@ -852,6 +772,86 @@
     {
       "timestamp": "2026-12-11T13:00:00Z",
       "value": 5983.8,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-11T14:00:00Z",
+      "value": 5834.32,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-11T15:00:00Z",
+      "value": 5955.9,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-11T16:00:00Z",
+      "value": 6076.64,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-11T17:00:00Z",
+      "value": 5833.45,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-11T18:00:00Z",
+      "value": 5501.86,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-11T19:00:00Z",
+      "value": 5204.16,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-11T20:00:00Z",
+      "value": 5020.97,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-11T21:00:00Z",
+      "value": 4916.17,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-11T22:00:00Z",
+      "value": 4773.36,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-11T23:00:00Z",
+      "value": 5022.27,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-12T00:00:00Z",
+      "value": 5070.31,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-12T01:00:00Z",
+      "value": 5064.92,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-12T02:00:00Z",
+      "value": 5398.11,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-12T03:00:00Z",
+      "value": 5330.49,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-12T04:00:00Z",
+      "value": 4973.76,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-12T05:00:00Z",
+      "value": 4580.15,
       "samples": 24
     }
   ]

@@ -9,94 +9,14 @@
     "description": "Real-time net cross-border electricity exchange (+ indicates net import into Finland; - indicates net export).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-11T15:03:12Z",
-    "record_count": 168
+    "updated_at_utc": "2026-12-12T07:43:18Z",
+    "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-04T15:00:00Z",
-      "value": -220.82,
-      "samples": 18
-    },
-    {
-      "timestamp": "2026-12-04T16:00:00Z",
-      "value": -263.67,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-04T17:00:00Z",
-      "value": 49.07,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-04T18:00:00Z",
-      "value": -249.6,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-04T19:00:00Z",
-      "value": -393.66,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-04T20:00:00Z",
-      "value": -644.6,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-04T21:00:00Z",
-      "value": -1012.38,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-04T22:00:00Z",
-      "value": -1153.26,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-04T23:00:00Z",
-      "value": -4.7,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-05T00:00:00Z",
-      "value": 300.77,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-05T01:00:00Z",
-      "value": 225.76,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-05T02:00:00Z",
-      "value": 213.11,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-05T03:00:00Z",
-      "value": -89.59,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-05T04:00:00Z",
-      "value": -375.29,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-05T05:00:00Z",
-      "value": -802.95,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-05T06:00:00Z",
-      "value": -1339.97,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-05T07:00:00Z",
-      "value": -1541.94,
-      "samples": 20
+      "value": -1689.32,
+      "samples": 5
     },
     {
       "timestamp": "2026-12-05T08:00:00Z",
@@ -852,6 +772,91 @@
       "timestamp": "2026-12-11T14:00:00Z",
       "value": -346.7,
       "samples": 20
+    },
+    {
+      "timestamp": "2026-12-11T15:00:00Z",
+      "value": -276.66,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-11T16:00:00Z",
+      "value": -384.96,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-11T17:00:00Z",
+      "value": -560.53,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-11T18:00:00Z",
+      "value": -770.41,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-11T19:00:00Z",
+      "value": -533.43,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-11T20:00:00Z",
+      "value": -681.47,
+      "samples": 18
+    },
+    {
+      "timestamp": "2026-12-11T21:00:00Z",
+      "value": -561.55,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-11T22:00:00Z",
+      "value": -524.93,
+      "samples": 18
+    },
+    {
+      "timestamp": "2026-12-11T23:00:00Z",
+      "value": 188.2,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-12T00:00:00Z",
+      "value": 233.13,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-12T01:00:00Z",
+      "value": 328.15,
+      "samples": 18
+    },
+    {
+      "timestamp": "2026-12-12T02:00:00Z",
+      "value": 532.63,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-12T03:00:00Z",
+      "value": 432.86,
+      "samples": 17
+    },
+    {
+      "timestamp": "2026-12-12T04:00:00Z",
+      "value": 590.74,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-12T05:00:00Z",
+      "value": 635.85,
+      "samples": 18
+    },
+    {
+      "timestamp": "2026-12-12T06:00:00Z",
+      "value": 481.6,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-12T07:00:00Z",
+      "value": 529.45,
+      "samples": 13
     }
   ]
 }
