@@ -9,99 +9,14 @@
     "description": "Real-time carbon intensity of electricity consumed in Finland including cross-border net imports.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-12T07:43:33Z",
-    "record_count": 169
+    "updated_at_utc": "2026-12-13T00:07:27Z",
+    "record_count": 168
   },
   "data": [
     {
-      "timestamp": "2026-12-05T07:00:00Z",
-      "value": 14.34,
-      "samples": 5
-    },
-    {
-      "timestamp": "2026-12-05T08:00:00Z",
-      "value": 14.38,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-05T09:00:00Z",
-      "value": 14.61,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-05T10:00:00Z",
-      "value": 14.64,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-05T11:00:00Z",
-      "value": 13.76,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-05T12:00:00Z",
-      "value": 13.47,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-05T13:00:00Z",
-      "value": 13.13,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-05T14:00:00Z",
-      "value": 12.83,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-05T15:00:00Z",
-      "value": 12.82,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-05T16:00:00Z",
-      "value": 12.95,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-05T17:00:00Z",
-      "value": 12.96,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-12-05T18:00:00Z",
-      "value": 13.15,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-05T19:00:00Z",
-      "value": 13.43,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-05T20:00:00Z",
-      "value": 13.55,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-05T21:00:00Z",
-      "value": 13.71,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-12-05T22:00:00Z",
-      "value": 13.78,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-05T23:00:00Z",
-      "value": 13.58,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-06T00:00:00Z",
-      "value": 13.54,
-      "samples": 20
+      "value": 13.53,
+      "samples": 17
     },
     {
       "timestamp": "2026-12-06T01:00:00Z",
@@ -855,8 +770,88 @@
     },
     {
       "timestamp": "2026-12-12T07:00:00Z",
-      "value": 19.72,
-      "samples": 13
+      "value": 19.65,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-12T08:00:00Z",
+      "value": 19.05,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-12T09:00:00Z",
+      "value": 18.43,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-12T10:00:00Z",
+      "value": 18.92,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-12T11:00:00Z",
+      "value": 18.6,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-12T12:00:00Z",
+      "value": 18.29,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-12T13:00:00Z",
+      "value": 18.04,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-12T14:00:00Z",
+      "value": 18.14,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-12T15:00:00Z",
+      "value": 18.19,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-12T16:00:00Z",
+      "value": 18.08,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-12T17:00:00Z",
+      "value": 17.88,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-12T18:00:00Z",
+      "value": 17.82,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-12T19:00:00Z",
+      "value": 18.2,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-12T20:00:00Z",
+      "value": 17.73,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-12T21:00:00Z",
+      "value": 17.76,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-12T22:00:00Z",
+      "value": 17.72,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-12T23:00:00Z",
+      "value": 18.4,
+      "samples": 19
     }
   ]
 }
