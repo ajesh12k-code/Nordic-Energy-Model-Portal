@@ -9,76 +9,11 @@
     "description": "Hourly solar photovoltaic generation across Denmark via Energinet.",
     "license": "Energinet / Nord Pool Open Data (CC BY 4.0)",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-13T00:07:30Z",
+    "updated_at_utc": "2026-12-13T13:27:19Z",
     "record_count": 168,
     "file_path": "data/dk_solar_production.json"
   },
   "data": [
-    {
-      "timestamp": "2026-12-05T23:00:00Z",
-      "value": 28.08,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-06T00:00:00Z",
-      "value": 28.4,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-06T01:00:00Z",
-      "value": 13.97,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-06T02:00:00Z",
-      "value": 15.63,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-06T03:00:00Z",
-      "value": 15.61,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-06T04:00:00Z",
-      "value": 15.19,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-06T05:00:00Z",
-      "value": 15.06,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-06T06:00:00Z",
-      "value": 14.27,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-06T07:00:00Z",
-      "value": 21.5,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-06T08:00:00Z",
-      "value": 167.15,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-06T09:00:00Z",
-      "value": 562.52,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-06T10:00:00Z",
-      "value": 841.06,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-06T11:00:00Z",
-      "value": 959.31,
-      "samples": 24
-    },
     {
       "timestamp": "2026-12-06T12:00:00Z",
       "value": 854.59,
@@ -852,6 +787,71 @@
     {
       "timestamp": "2026-12-12T22:00:00Z",
       "value": 13.17,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-12T23:00:00Z",
+      "value": 9.18,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-13T00:00:00Z",
+      "value": 15.55,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-13T01:00:00Z",
+      "value": 46.67,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-13T02:00:00Z",
+      "value": 55.34,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-13T03:00:00Z",
+      "value": 29.77,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-13T04:00:00Z",
+      "value": 4.65,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-13T05:00:00Z",
+      "value": 4.2,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-13T06:00:00Z",
+      "value": 5.43,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-13T07:00:00Z",
+      "value": 6.46,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-13T08:00:00Z",
+      "value": 31.83,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-13T09:00:00Z",
+      "value": 94.73,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-13T10:00:00Z",
+      "value": 139.94,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-13T11:00:00Z",
+      "value": 188.62,
       "samples": 24
     }
   ]

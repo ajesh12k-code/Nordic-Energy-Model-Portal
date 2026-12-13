@@ -9,79 +9,14 @@
     "description": "Subsea HVDC transmission between Finland and Sweden bidding zone SE3 (+ import to FI, - export to SE3).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-13T00:07:18Z",
-    "record_count": 168
+    "updated_at_utc": "2026-12-13T13:27:06Z",
+    "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-06T00:00:00Z",
-      "value": -1193.6,
-      "samples": 17
-    },
-    {
-      "timestamp": "2026-12-06T01:00:00Z",
-      "value": -1193.6,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-06T02:00:00Z",
-      "value": -1193.63,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-06T03:00:00Z",
-      "value": -1193.68,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-06T04:00:00Z",
-      "value": -1193.46,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-06T05:00:00Z",
-      "value": -1193.2,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-06T06:00:00Z",
-      "value": -1193.16,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-06T07:00:00Z",
-      "value": -1193.26,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-06T08:00:00Z",
-      "value": -1193.77,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-06T09:00:00Z",
-      "value": -1194.01,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-06T10:00:00Z",
-      "value": -1193.95,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-06T11:00:00Z",
-      "value": -916.29,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-06T12:00:00Z",
-      "value": -896.27,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-06T13:00:00Z",
-      "value": -896.33,
-      "samples": 20
+      "value": -896.34,
+      "samples": 10
     },
     {
       "timestamp": "2026-12-06T14:00:00Z",
@@ -850,8 +785,78 @@
     },
     {
       "timestamp": "2026-12-12T23:00:00Z",
-      "value": 1192.14,
+      "value": 1192.35,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-13T00:00:00Z",
+      "value": 1037.97,
       "samples": 19
+    },
+    {
+      "timestamp": "2026-12-13T01:00:00Z",
+      "value": 847.95,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-13T02:00:00Z",
+      "value": 796.6,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-13T03:00:00Z",
+      "value": 796.4,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-13T04:00:00Z",
+      "value": 796.4,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-13T05:00:00Z",
+      "value": 796.5,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-13T06:00:00Z",
+      "value": 795.17,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-13T07:00:00Z",
+      "value": 744.36,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-13T08:00:00Z",
+      "value": 807.23,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-13T09:00:00Z",
+      "value": 838.98,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-13T10:00:00Z",
+      "value": 650.71,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-13T11:00:00Z",
+      "value": 527.63,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-13T12:00:00Z",
+      "value": 371.56,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-13T13:00:00Z",
+      "value": 114.75,
+      "samples": 8
     }
   ]
 }
