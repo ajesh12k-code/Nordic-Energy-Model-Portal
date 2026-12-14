@@ -9,94 +9,14 @@
     "description": "Baseload nuclear power generation across Finnish reactors.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-13T13:26:49Z",
+    "updated_at_utc": "2026-12-14T05:04:41Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-06T13:00:00Z",
-      "value": 3094.59,
-      "samples": 11
-    },
-    {
-      "timestamp": "2026-12-06T14:00:00Z",
-      "value": 3095.16,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-06T15:00:00Z",
-      "value": 3095.09,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-06T16:00:00Z",
-      "value": 3094.85,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-06T17:00:00Z",
-      "value": 3094.49,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-06T18:00:00Z",
-      "value": 3094.71,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-06T19:00:00Z",
-      "value": 3093.85,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-06T20:00:00Z",
-      "value": 3093.85,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-06T21:00:00Z",
-      "value": 3093.87,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-06T22:00:00Z",
-      "value": 3094.16,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-06T23:00:00Z",
-      "value": 3093.74,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-07T00:00:00Z",
-      "value": 3092.38,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-07T01:00:00Z",
-      "value": 3093.77,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-07T02:00:00Z",
-      "value": 3093.85,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-07T03:00:00Z",
-      "value": 3094.36,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-07T04:00:00Z",
-      "value": 3094.65,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-07T05:00:00Z",
-      "value": 3094.34,
-      "samples": 20
+      "value": 3094.19,
+      "samples": 18
     },
     {
       "timestamp": "2026-12-07T06:00:00Z",
@@ -855,8 +775,88 @@
     },
     {
       "timestamp": "2026-12-13T13:00:00Z",
-      "value": 4232.33,
-      "samples": 8
+      "value": 4232.37,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-13T14:00:00Z",
+      "value": 4232.07,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-13T15:00:00Z",
+      "value": 4232.93,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-13T16:00:00Z",
+      "value": 4232.3,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-13T17:00:00Z",
+      "value": 4232.58,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-13T18:00:00Z",
+      "value": 4231.77,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-13T19:00:00Z",
+      "value": 4231.47,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-13T20:00:00Z",
+      "value": 4231.9,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-13T21:00:00Z",
+      "value": 4232.24,
+      "samples": 18
+    },
+    {
+      "timestamp": "2026-12-13T22:00:00Z",
+      "value": 4232.19,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-13T23:00:00Z",
+      "value": 4225.54,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "value": 4225.33,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-14T01:00:00Z",
+      "value": 4226.64,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-14T02:00:00Z",
+      "value": 4226.64,
+      "samples": 18
+    },
+    {
+      "timestamp": "2026-12-14T03:00:00Z",
+      "value": 4219.18,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-14T04:00:00Z",
+      "value": 4186.85,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-14T05:00:00Z",
+      "value": 4190.0,
+      "samples": 1
     }
   ]
 }
