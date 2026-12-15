@@ -9,101 +9,11 @@
     "description": "Hourly solar photovoltaic generation across Denmark via Energinet.",
     "license": "Energinet / Nord Pool Open Data (CC BY 4.0)",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-14T22:37:34Z",
+    "updated_at_utc": "2026-12-15T16:49:03Z",
     "record_count": 168,
     "file_path": "data/dk_solar_production.json"
   },
   "data": [
-    {
-      "timestamp": "2026-12-07T21:00:00Z",
-      "value": 14.35,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-07T22:00:00Z",
-      "value": 14.63,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-07T23:00:00Z",
-      "value": 33.46,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-08T00:00:00Z",
-      "value": 18.11,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-08T01:00:00Z",
-      "value": 16.06,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-08T02:00:00Z",
-      "value": 14.3,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-08T03:00:00Z",
-      "value": 22.53,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-08T04:00:00Z",
-      "value": 14.05,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-08T05:00:00Z",
-      "value": 14.04,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-08T06:00:00Z",
-      "value": 14.24,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-08T07:00:00Z",
-      "value": 31.37,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-08T08:00:00Z",
-      "value": 295.01,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-08T09:00:00Z",
-      "value": 785.73,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-08T10:00:00Z",
-      "value": 1105.64,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-08T11:00:00Z",
-      "value": 1155.76,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-08T12:00:00Z",
-      "value": 846.71,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-08T13:00:00Z",
-      "value": 373.34,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-08T14:00:00Z",
-      "value": 85.28,
-      "samples": 24
-    },
     {
       "timestamp": "2026-12-08T15:00:00Z",
       "value": 7.9,
@@ -852,6 +762,96 @@
     {
       "timestamp": "2026-12-14T20:00:00Z",
       "value": 29.76,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-14T21:00:00Z",
+      "value": 8.7,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-14T22:00:00Z",
+      "value": 4.39,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-14T23:00:00Z",
+      "value": 28.15,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "value": 4.6,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-15T01:00:00Z",
+      "value": 6.86,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-15T02:00:00Z",
+      "value": 4.54,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-15T03:00:00Z",
+      "value": 4.64,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-15T04:00:00Z",
+      "value": 4.33,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-15T05:00:00Z",
+      "value": 4.14,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-15T06:00:00Z",
+      "value": 4.22,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-15T07:00:00Z",
+      "value": 15.1,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-15T08:00:00Z",
+      "value": 39.0,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-15T09:00:00Z",
+      "value": 128.44,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-15T10:00:00Z",
+      "value": 258.77,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-15T11:00:00Z",
+      "value": 331.87,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-15T12:00:00Z",
+      "value": 211.96,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-15T13:00:00Z",
+      "value": 90.89,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-15T14:00:00Z",
+      "value": 17.75,
       "samples": 24
     }
   ]
