@@ -9,44 +9,14 @@
     "description": "Subsea HVDC transmission between Finland and Sweden bidding zone SE3 (+ import to FI, - export to SE3).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-17T00:57:03Z",
-    "record_count": 168
+    "updated_at_utc": "2026-12-17T07:17:34Z",
+    "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-10T01:00:00Z",
-      "value": 1168.79,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-10T02:00:00Z",
-      "value": 1174.54,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-10T03:00:00Z",
-      "value": 1195.58,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-10T04:00:00Z",
-      "value": 1121.6,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-10T05:00:00Z",
-      "value": 1099.49,
-      "samples": 18
-    },
-    {
-      "timestamp": "2026-12-10T06:00:00Z",
-      "value": 1082.21,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-10T07:00:00Z",
-      "value": 1151.89,
-      "samples": 19
+      "value": 1154.4,
+      "samples": 14
     },
     {
       "timestamp": "2026-12-10T08:00:00Z",
@@ -850,8 +820,43 @@
     },
     {
       "timestamp": "2026-12-17T00:00:00Z",
-      "value": -690.49,
-      "samples": 18
+      "value": -690.41,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-17T01:00:00Z",
+      "value": -676.13,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-17T02:00:00Z",
+      "value": -494.59,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-17T03:00:00Z",
+      "value": -441.71,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-17T04:00:00Z",
+      "value": -834.53,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-17T05:00:00Z",
+      "value": -1183.69,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-17T06:00:00Z",
+      "value": -1113.76,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-17T07:00:00Z",
+      "value": -1078.49,
+      "samples": 5
     }
   ]
 }

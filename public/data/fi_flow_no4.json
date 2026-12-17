@@ -9,44 +9,14 @@
     "description": "Cross-border transmission between Finnish Lapland and Norway bidding zone NO4 (+ import to FI, - export to NO4).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-17T00:57:06Z",
-    "record_count": 168
+    "updated_at_utc": "2026-12-17T07:17:37Z",
+    "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-10T01:00:00Z",
-      "value": -15.9,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-10T02:00:00Z",
-      "value": -14.52,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-10T03:00:00Z",
-      "value": -10.05,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-10T04:00:00Z",
-      "value": -9.71,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-10T05:00:00Z",
-      "value": -7.89,
-      "samples": 18
-    },
-    {
-      "timestamp": "2026-12-10T06:00:00Z",
-      "value": -10.17,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-10T07:00:00Z",
-      "value": -8.68,
-      "samples": 20
+      "value": -7.36,
+      "samples": 14
     },
     {
       "timestamp": "2026-12-10T08:00:00Z",
@@ -850,8 +820,43 @@
     },
     {
       "timestamp": "2026-12-17T00:00:00Z",
-      "value": -57.51,
-      "samples": 18
+      "value": -58.12,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-17T01:00:00Z",
+      "value": -66.82,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-17T02:00:00Z",
+      "value": -60.08,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-17T03:00:00Z",
+      "value": -55.84,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-17T04:00:00Z",
+      "value": -47.7,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-17T05:00:00Z",
+      "value": -40.74,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-17T06:00:00Z",
+      "value": -45.7,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-17T07:00:00Z",
+      "value": -38.34,
+      "samples": 5
     }
   ]
 }
