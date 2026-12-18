@@ -9,44 +9,14 @@
     "description": "Real-time carbon intensity of electricity consumed in Finland including cross-border net imports.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-18T12:43:13Z",
+    "updated_at_utc": "2026-12-18T18:08:01Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-11T12:00:00Z",
-      "value": 24.88,
-      "samples": 5
-    },
-    {
-      "timestamp": "2026-12-11T13:00:00Z",
-      "value": 24.3,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-11T14:00:00Z",
-      "value": 24.5,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-11T15:00:00Z",
-      "value": 25.16,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-11T16:00:00Z",
-      "value": 24.63,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-11T17:00:00Z",
-      "value": 24.4,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-11T18:00:00Z",
-      "value": 23.47,
-      "samples": 19
+      "value": 23.38,
+      "samples": 16
     },
     {
       "timestamp": "2026-12-11T19:00:00Z",
@@ -855,8 +825,38 @@
     },
     {
       "timestamp": "2026-12-18T12:00:00Z",
-      "value": 29.51,
-      "samples": 13
+      "value": 29.48,
+      "samples": 18
+    },
+    {
+      "timestamp": "2026-12-18T13:00:00Z",
+      "value": 29.47,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-18T14:00:00Z",
+      "value": 28.65,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-18T15:00:00Z",
+      "value": 26.92,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-18T16:00:00Z",
+      "value": 25.6,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-18T17:00:00Z",
+      "value": 25.54,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-18T18:00:00Z",
+      "value": 24.86,
+      "samples": 1
     }
   ]
 }
