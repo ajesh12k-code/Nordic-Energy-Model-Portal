@@ -9,44 +9,14 @@
     "description": "Real-time net cross-border electricity exchange (+ indicates net import into Finland; - indicates net export).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-19T01:17:25Z",
+    "updated_at_utc": "2026-12-19T07:53:15Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-12T01:00:00Z",
-      "value": 299.34,
-      "samples": 12
-    },
-    {
-      "timestamp": "2026-12-12T02:00:00Z",
-      "value": 532.63,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-12-12T03:00:00Z",
-      "value": 432.86,
-      "samples": 17
-    },
-    {
-      "timestamp": "2026-12-12T04:00:00Z",
-      "value": 590.74,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-12-12T05:00:00Z",
-      "value": 635.85,
-      "samples": 18
-    },
-    {
-      "timestamp": "2026-12-12T06:00:00Z",
-      "value": 481.6,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-12T07:00:00Z",
-      "value": 508.59,
-      "samples": 19
+      "value": 471.41,
+      "samples": 2
     },
     {
       "timestamp": "2026-12-12T08:00:00Z",
@@ -855,8 +825,38 @@
     },
     {
       "timestamp": "2026-12-19T01:00:00Z",
-      "value": -1429.55,
-      "samples": 4
+      "value": -1277.04,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-19T02:00:00Z",
+      "value": -1203.11,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-19T03:00:00Z",
+      "value": -1322.97,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-19T04:00:00Z",
+      "value": -1444.98,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-19T05:00:00Z",
+      "value": -1663.23,
+      "samples": 18
+    },
+    {
+      "timestamp": "2026-12-19T06:00:00Z",
+      "value": -1520.77,
+      "samples": 18
+    },
+    {
+      "timestamp": "2026-12-19T07:00:00Z",
+      "value": -1463.76,
+      "samples": 15
     }
   ]
 }

@@ -9,44 +9,14 @@
     "description": "Subsea EstLink 1 & 2 HVDC transmission between Finland and Estonia (+ import to FI, - export to EE).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-19T01:17:37Z",
+    "updated_at_utc": "2026-12-19T07:53:27Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-12T01:00:00Z",
-      "value": 1010.63,
-      "samples": 13
-    },
-    {
-      "timestamp": "2026-12-12T02:00:00Z",
-      "value": 1004.9,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-12T03:00:00Z",
-      "value": 1019.74,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-12T04:00:00Z",
-      "value": 1030.1,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-12-12T05:00:00Z",
-      "value": 1028.26,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-12-12T06:00:00Z",
-      "value": 1008.49,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-12T07:00:00Z",
-      "value": 1023.16,
-      "samples": 19
+      "value": 1027.16,
+      "samples": 2
     },
     {
       "timestamp": "2026-12-12T08:00:00Z",
@@ -855,8 +825,38 @@
     },
     {
       "timestamp": "2026-12-19T01:00:00Z",
-      "value": 1012.67,
-      "samples": 4
+      "value": 1023.6,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-19T02:00:00Z",
+      "value": 1028.04,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-19T03:00:00Z",
+      "value": 1024.78,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-19T04:00:00Z",
+      "value": 1029.68,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-19T05:00:00Z",
+      "value": 1027.85,
+      "samples": 18
+    },
+    {
+      "timestamp": "2026-12-19T06:00:00Z",
+      "value": 1001.42,
+      "samples": 18
+    },
+    {
+      "timestamp": "2026-12-19T07:00:00Z",
+      "value": 1006.49,
+      "samples": 15
     }
   ]
 }

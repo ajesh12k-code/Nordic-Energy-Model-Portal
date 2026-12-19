@@ -9,41 +9,11 @@
     "description": "Combined Danish onshore and offshore wind turbine electricity generation via Energinet.",
     "license": "Energinet / Nord Pool Open Data (CC BY 4.0)",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-19T01:17:44Z",
+    "updated_at_utc": "2026-12-19T07:53:34Z",
     "record_count": 168,
     "file_path": "data/dk_wind_production.json"
   },
   "data": [
-    {
-      "timestamp": "2026-12-12T00:00:00Z",
-      "value": 2286.6,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-12T01:00:00Z",
-      "value": 2604.73,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-12T02:00:00Z",
-      "value": 3163.91,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-12T03:00:00Z",
-      "value": 3275.84,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-12T04:00:00Z",
-      "value": 3125.49,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-12T05:00:00Z",
-      "value": 2657.95,
-      "samples": 24
-    },
     {
       "timestamp": "2026-12-12T06:00:00Z",
       "value": 1941.13,
@@ -852,6 +822,36 @@
     {
       "timestamp": "2026-12-18T23:00:00Z",
       "value": 4373.35,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-19T00:00:00Z",
+      "value": 4095.72,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-19T01:00:00Z",
+      "value": 3951.62,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-19T02:00:00Z",
+      "value": 3929.54,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-19T03:00:00Z",
+      "value": 3820.49,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-19T04:00:00Z",
+      "value": 3689.43,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-19T05:00:00Z",
+      "value": 3576.4,
       "samples": 24
     }
   ]
