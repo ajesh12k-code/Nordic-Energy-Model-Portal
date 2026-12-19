@@ -9,34 +9,14 @@
     "description": "Subsea HVDC transmission between Finland and Sweden bidding zone SE3 (+ import to FI, - export to SE3).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-19T18:24:31Z",
+    "updated_at_utc": "2026-12-19T22:07:14Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-12T18:00:00Z",
-      "value": 580.67,
-      "samples": 11
-    },
-    {
-      "timestamp": "2026-12-12T19:00:00Z",
-      "value": 589.2,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-12T20:00:00Z",
-      "value": 483.86,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-12T21:00:00Z",
-      "value": 475.82,
-      "samples": 19
-    },
-    {
       "timestamp": "2026-12-12T22:00:00Z",
-      "value": 648.3,
-      "samples": 20
+      "value": 654.9,
+      "samples": 17
     },
     {
       "timestamp": "2026-12-12T23:00:00Z",
@@ -855,8 +835,28 @@
     },
     {
       "timestamp": "2026-12-19T18:00:00Z",
-      "value": 122.73,
-      "samples": 7
+      "value": 121.95,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-19T19:00:00Z",
+      "value": 315.28,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-19T20:00:00Z",
+      "value": 126.34,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-19T21:00:00Z",
+      "value": 218.83,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-19T22:00:00Z",
+      "value": 376.93,
+      "samples": 1
     }
   ]
 }
