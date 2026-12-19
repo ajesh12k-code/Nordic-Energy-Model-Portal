@@ -9,46 +9,11 @@
     "description": "Combined Danish onshore and offshore wind turbine electricity generation via Energinet.",
     "license": "Energinet / Nord Pool Open Data (CC BY 4.0)",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-19T07:53:34Z",
+    "updated_at_utc": "2026-12-19T14:09:29Z",
     "record_count": 168,
     "file_path": "data/dk_wind_production.json"
   },
   "data": [
-    {
-      "timestamp": "2026-12-12T06:00:00Z",
-      "value": 1941.13,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-12T07:00:00Z",
-      "value": 1753.64,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-12T08:00:00Z",
-      "value": 1310.2,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-12T09:00:00Z",
-      "value": 966.32,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-12T10:00:00Z",
-      "value": 814.96,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-12T11:00:00Z",
-      "value": 707.48,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-12T12:00:00Z",
-      "value": 831.61,
-      "samples": 24
-    },
     {
       "timestamp": "2026-12-12T13:00:00Z",
       "value": 941.71,
@@ -852,6 +817,41 @@
     {
       "timestamp": "2026-12-19T05:00:00Z",
       "value": 3576.4,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-19T06:00:00Z",
+      "value": 3399.52,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-19T07:00:00Z",
+      "value": 3418.72,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-19T08:00:00Z",
+      "value": 3339.15,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-19T09:00:00Z",
+      "value": 3218.66,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-19T10:00:00Z",
+      "value": 3013.59,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-19T11:00:00Z",
+      "value": 2859.36,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-19T12:00:00Z",
+      "value": 2950.56,
       "samples": 24
     }
   ]

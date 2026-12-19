@@ -9,7 +9,7 @@
     "description": "Hourly 100m hub-height wind speed across 5 Finnish cities (including Vaasa and Oulu wind corridors) for wind generation curve modeling.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-19T07:53:37Z",
+    "updated_at_utc": "2026-12-19T14:09:31Z",
     "record_count": 216,
     "locations": [
       {
