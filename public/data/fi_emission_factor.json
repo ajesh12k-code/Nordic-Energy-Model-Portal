@@ -9,64 +9,14 @@
     "description": "Real-time carbon intensity of electricity consumed in Finland including cross-border net imports.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-21T08:52:52Z",
+    "updated_at_utc": "2026-12-21T18:56:37Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-14T08:00:00Z",
-      "value": 50.45,
-      "samples": 2
-    },
-    {
-      "timestamp": "2026-12-14T09:00:00Z",
-      "value": 52.93,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-14T10:00:00Z",
-      "value": 55.24,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-14T11:00:00Z",
-      "value": 57.1,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-14T12:00:00Z",
-      "value": 58.66,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-14T13:00:00Z",
-      "value": 59.9,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-14T14:00:00Z",
-      "value": 60.22,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-14T15:00:00Z",
-      "value": 57.64,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-14T16:00:00Z",
-      "value": 56.41,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-14T17:00:00Z",
-      "value": 57.36,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-14T18:00:00Z",
-      "value": 57.37,
-      "samples": 20
+      "value": 57.7,
+      "samples": 1
     },
     {
       "timestamp": "2026-12-14T19:00:00Z",
@@ -855,8 +805,58 @@
     },
     {
       "timestamp": "2026-12-21T08:00:00Z",
-      "value": 27.49,
-      "samples": 16
+      "value": 27.54,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-21T09:00:00Z",
+      "value": 27.85,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-21T10:00:00Z",
+      "value": 28.15,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-21T11:00:00Z",
+      "value": 28.51,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-21T12:00:00Z",
+      "value": 28.33,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-21T13:00:00Z",
+      "value": 28.09,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-21T14:00:00Z",
+      "value": 27.68,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-21T15:00:00Z",
+      "value": 27.53,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-21T16:00:00Z",
+      "value": 27.72,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-21T17:00:00Z",
+      "value": 27.47,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-21T18:00:00Z",
+      "value": 26.98,
+      "samples": 18
     }
   ]
 }
