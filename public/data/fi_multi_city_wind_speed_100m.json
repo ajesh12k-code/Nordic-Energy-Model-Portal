@@ -9,7 +9,7 @@
     "description": "Hourly 100m hub-height wind speed across 5 Finnish cities (including Vaasa and Oulu wind corridors) for wind generation curve modeling.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-20T22:22:51Z",
+    "updated_at_utc": "2026-12-21T02:02:19Z",
     "record_count": 216,
     "locations": [
       {
@@ -45,294 +45,6 @@
     ]
   },
   "data": [
-    {
-      "timestamp": "2026-12-13T00:00:00Z",
-      "value": 8.18,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 10.08,
-        "tampere": 8.42,
-        "lappeenranta": 5.63,
-        "vaasa": 7.96,
-        "oulu": 8.82
-      }
-    },
-    {
-      "timestamp": "2026-12-13T01:00:00Z",
-      "value": 8.13,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 10.15,
-        "tampere": 8.42,
-        "lappeenranta": 5.65,
-        "vaasa": 7.4,
-        "oulu": 9.01
-      }
-    },
-    {
-      "timestamp": "2026-12-13T02:00:00Z",
-      "value": 7.99,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 9.9,
-        "tampere": 7.82,
-        "lappeenranta": 5.95,
-        "vaasa": 7.32,
-        "oulu": 8.97
-      }
-    },
-    {
-      "timestamp": "2026-12-13T03:00:00Z",
-      "value": 7.85,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 9.81,
-        "tampere": 7.45,
-        "lappeenranta": 5.64,
-        "vaasa": 7.21,
-        "oulu": 9.12
-      }
-    },
-    {
-      "timestamp": "2026-12-13T04:00:00Z",
-      "value": 7.85,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 9.71,
-        "tampere": 6.68,
-        "lappeenranta": 6.27,
-        "vaasa": 7.41,
-        "oulu": 9.19
-      }
-    },
-    {
-      "timestamp": "2026-12-13T05:00:00Z",
-      "value": 7.88,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 9.81,
-        "tampere": 7.14,
-        "lappeenranta": 6.06,
-        "vaasa": 7.43,
-        "oulu": 8.95
-      }
-    },
-    {
-      "timestamp": "2026-12-13T06:00:00Z",
-      "value": 7.98,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 10.15,
-        "tampere": 7.75,
-        "lappeenranta": 5.87,
-        "vaasa": 7.47,
-        "oulu": 8.66
-      }
-    },
-    {
-      "timestamp": "2026-12-13T07:00:00Z",
-      "value": 8.11,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 10.58,
-        "tampere": 7.88,
-        "lappeenranta": 6.0,
-        "vaasa": 7.53,
-        "oulu": 8.56
-      }
-    },
-    {
-      "timestamp": "2026-12-13T08:00:00Z",
-      "value": 8.13,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 10.75,
-        "tampere": 7.27,
-        "lappeenranta": 6.48,
-        "vaasa": 7.88,
-        "oulu": 8.26
-      }
-    },
-    {
-      "timestamp": "2026-12-13T09:00:00Z",
-      "value": 8.08,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 10.93,
-        "tampere": 7.49,
-        "lappeenranta": 6.24,
-        "vaasa": 7.65,
-        "oulu": 8.1
-      }
-    },
-    {
-      "timestamp": "2026-12-13T10:00:00Z",
-      "value": 7.55,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 10.79,
-        "tampere": 7.06,
-        "lappeenranta": 4.8,
-        "vaasa": 7.29,
-        "oulu": 7.8
-      }
-    },
-    {
-      "timestamp": "2026-12-13T11:00:00Z",
-      "value": 7.24,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 10.64,
-        "tampere": 6.47,
-        "lappeenranta": 4.33,
-        "vaasa": 7.16,
-        "oulu": 7.6
-      }
-    },
-    {
-      "timestamp": "2026-12-13T12:00:00Z",
-      "value": 7.54,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 9.97,
-        "tampere": 7.85,
-        "lappeenranta": 5.71,
-        "vaasa": 7.18,
-        "oulu": 6.98
-      }
-    },
-    {
-      "timestamp": "2026-12-13T13:00:00Z",
-      "value": 7.61,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 9.48,
-        "tampere": 7.25,
-        "lappeenranta": 7.36,
-        "vaasa": 6.96,
-        "oulu": 7.02
-      }
-    },
-    {
-      "timestamp": "2026-12-13T14:00:00Z",
-      "value": 7.61,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 9.14,
-        "tampere": 7.04,
-        "lappeenranta": 7.68,
-        "vaasa": 7.2,
-        "oulu": 7.01
-      }
-    },
-    {
-      "timestamp": "2026-12-13T15:00:00Z",
-      "value": 7.47,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 9.51,
-        "tampere": 6.84,
-        "lappeenranta": 6.98,
-        "vaasa": 7.07,
-        "oulu": 6.96
-      }
-    },
-    {
-      "timestamp": "2026-12-13T16:00:00Z",
-      "value": 7.27,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 9.24,
-        "tampere": 6.39,
-        "lappeenranta": 6.61,
-        "vaasa": 7.02,
-        "oulu": 7.11
-      }
-    },
-    {
-      "timestamp": "2026-12-13T17:00:00Z",
-      "value": 6.88,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 8.31,
-        "tampere": 5.9,
-        "lappeenranta": 6.19,
-        "vaasa": 6.84,
-        "oulu": 7.16
-      }
-    },
-    {
-      "timestamp": "2026-12-13T18:00:00Z",
-      "value": 6.74,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 7.93,
-        "tampere": 6.17,
-        "lappeenranta": 6.79,
-        "vaasa": 6.4,
-        "oulu": 6.4
-      }
-    },
-    {
-      "timestamp": "2026-12-13T19:00:00Z",
-      "value": 6.69,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 7.87,
-        "tampere": 6.4,
-        "lappeenranta": 6.33,
-        "vaasa": 6.49,
-        "oulu": 6.37
-      }
-    },
-    {
-      "timestamp": "2026-12-13T20:00:00Z",
-      "value": 6.47,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 7.62,
-        "tampere": 5.8,
-        "lappeenranta": 6.05,
-        "vaasa": 6.72,
-        "oulu": 6.18
-      }
-    },
-    {
-      "timestamp": "2026-12-13T21:00:00Z",
-      "value": 6.29,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 7.37,
-        "tampere": 5.78,
-        "lappeenranta": 5.87,
-        "vaasa": 6.49,
-        "oulu": 5.95
-      }
-    },
-    {
-      "timestamp": "2026-12-13T22:00:00Z",
-      "value": 6.12,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 7.17,
-        "tampere": 5.4,
-        "lappeenranta": 5.3,
-        "vaasa": 6.86,
-        "oulu": 5.89
-      }
-    },
-    {
-      "timestamp": "2026-12-13T23:00:00Z",
-      "value": 6.08,
-      "samples": 5,
-      "by_city": {
-        "helsinki": 6.94,
-        "tampere": 5.4,
-        "lappeenranta": 5.09,
-        "vaasa": 7.05,
-        "oulu": 5.9
-      }
-    },
     {
       "timestamp": "2026-12-14T00:00:00Z",
       "value": 6.24,
@@ -2635,6 +2347,294 @@
         "lappeenranta": 8.84,
         "vaasa": 3.78,
         "oulu": 4.99
+      }
+    },
+    {
+      "timestamp": "2026-12-22T00:00:00Z",
+      "value": 6.65,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 8.11,
+        "tampere": 7.24,
+        "lappeenranta": 8.62,
+        "vaasa": 4.81,
+        "oulu": 4.49
+      }
+    },
+    {
+      "timestamp": "2026-12-22T01:00:00Z",
+      "value": 6.25,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 6.91,
+        "tampere": 6.99,
+        "lappeenranta": 8.49,
+        "vaasa": 5.1,
+        "oulu": 3.75
+      }
+    },
+    {
+      "timestamp": "2026-12-22T02:00:00Z",
+      "value": 6.08,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 6.89,
+        "tampere": 6.5,
+        "lappeenranta": 8.45,
+        "vaasa": 5.45,
+        "oulu": 3.09
+      }
+    },
+    {
+      "timestamp": "2026-12-22T03:00:00Z",
+      "value": 6.12,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 6.94,
+        "tampere": 6.11,
+        "lappeenranta": 8.47,
+        "vaasa": 5.73,
+        "oulu": 3.35
+      }
+    },
+    {
+      "timestamp": "2026-12-22T04:00:00Z",
+      "value": 5.98,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 6.92,
+        "tampere": 6.11,
+        "lappeenranta": 8.05,
+        "vaasa": 5.46,
+        "oulu": 3.38
+      }
+    },
+    {
+      "timestamp": "2026-12-22T05:00:00Z",
+      "value": 5.76,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 6.37,
+        "tampere": 6.17,
+        "lappeenranta": 7.2,
+        "vaasa": 4.84,
+        "oulu": 4.22
+      }
+    },
+    {
+      "timestamp": "2026-12-22T06:00:00Z",
+      "value": 5.73,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 6.35,
+        "tampere": 6.24,
+        "lappeenranta": 6.58,
+        "vaasa": 4.42,
+        "oulu": 5.08
+      }
+    },
+    {
+      "timestamp": "2026-12-22T07:00:00Z",
+      "value": 5.65,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 6.37,
+        "tampere": 6.02,
+        "lappeenranta": 6.3,
+        "vaasa": 4.39,
+        "oulu": 5.17
+      }
+    },
+    {
+      "timestamp": "2026-12-22T08:00:00Z",
+      "value": 5.44,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 5.23,
+        "tampere": 5.74,
+        "lappeenranta": 6.58,
+        "vaasa": 4.31,
+        "oulu": 5.35
+      }
+    },
+    {
+      "timestamp": "2026-12-22T09:00:00Z",
+      "value": 5.2,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 4.43,
+        "tampere": 5.48,
+        "lappeenranta": 6.49,
+        "vaasa": 4.03,
+        "oulu": 5.56
+      }
+    },
+    {
+      "timestamp": "2026-12-22T10:00:00Z",
+      "value": 4.81,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 3.92,
+        "tampere": 5.5,
+        "lappeenranta": 6.31,
+        "vaasa": 3.12,
+        "oulu": 5.18
+      }
+    },
+    {
+      "timestamp": "2026-12-22T11:00:00Z",
+      "value": 4.27,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 3.55,
+        "tampere": 5.35,
+        "lappeenranta": 5.25,
+        "vaasa": 2.19,
+        "oulu": 5.03
+      }
+    },
+    {
+      "timestamp": "2026-12-22T12:00:00Z",
+      "value": 3.66,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 2.99,
+        "tampere": 4.6,
+        "lappeenranta": 5.03,
+        "vaasa": 1.84,
+        "oulu": 3.82
+      }
+    },
+    {
+      "timestamp": "2026-12-22T13:00:00Z",
+      "value": 3.47,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 2.47,
+        "tampere": 3.7,
+        "lappeenranta": 5.15,
+        "vaasa": 2.87,
+        "oulu": 3.16
+      }
+    },
+    {
+      "timestamp": "2026-12-22T14:00:00Z",
+      "value": 3.18,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 1.96,
+        "tampere": 3.0,
+        "lappeenranta": 4.88,
+        "vaasa": 3.19,
+        "oulu": 2.86
+      }
+    },
+    {
+      "timestamp": "2026-12-22T15:00:00Z",
+      "value": 2.9,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 1.22,
+        "tampere": 2.92,
+        "lappeenranta": 4.55,
+        "vaasa": 2.99,
+        "oulu": 2.8
+      }
+    },
+    {
+      "timestamp": "2026-12-22T16:00:00Z",
+      "value": 2.62,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 0.7,
+        "tampere": 3.32,
+        "lappeenranta": 4.09,
+        "vaasa": 2.78,
+        "oulu": 2.21
+      }
+    },
+    {
+      "timestamp": "2026-12-22T17:00:00Z",
+      "value": 2.6,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 1.37,
+        "tampere": 3.36,
+        "lappeenranta": 3.58,
+        "vaasa": 2.51,
+        "oulu": 2.17
+      }
+    },
+    {
+      "timestamp": "2026-12-22T18:00:00Z",
+      "value": 2.92,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 1.9,
+        "tampere": 3.35,
+        "lappeenranta": 3.01,
+        "vaasa": 3.03,
+        "oulu": 3.32
+      }
+    },
+    {
+      "timestamp": "2026-12-22T19:00:00Z",
+      "value": 2.9,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 1.5,
+        "tampere": 3.8,
+        "lappeenranta": 2.45,
+        "vaasa": 3.35,
+        "oulu": 3.38
+      }
+    },
+    {
+      "timestamp": "2026-12-22T20:00:00Z",
+      "value": 3.06,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 1.32,
+        "tampere": 4.52,
+        "lappeenranta": 2.1,
+        "vaasa": 3.37,
+        "oulu": 3.97
+      }
+    },
+    {
+      "timestamp": "2026-12-22T21:00:00Z",
+      "value": 3.47,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 2.19,
+        "tampere": 4.39,
+        "lappeenranta": 2.97,
+        "vaasa": 3.35,
+        "oulu": 4.47
+      }
+    },
+    {
+      "timestamp": "2026-12-22T22:00:00Z",
+      "value": 3.37,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 3.07,
+        "tampere": 3.54,
+        "lappeenranta": 2.38,
+        "vaasa": 3.47,
+        "oulu": 4.39
+      }
+    },
+    {
+      "timestamp": "2026-12-22T23:00:00Z",
+      "value": 3.67,
+      "samples": 5,
+      "by_city": {
+        "helsinki": 4.3,
+        "tampere": 3.62,
+        "lappeenranta": 1.47,
+        "vaasa": 4.12,
+        "oulu": 4.85
       }
     }
   ]
