@@ -9,44 +9,14 @@
     "description": "Total domestic electricity production across all Finnish power plants.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-21T02:01:39Z",
-    "record_count": 168
+    "updated_at_utc": "2026-12-21T08:52:18Z",
+    "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-14T02:00:00Z",
-      "value": 11003.7,
-      "samples": 17
-    },
-    {
-      "timestamp": "2026-12-14T03:00:00Z",
-      "value": 11297.44,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-14T04:00:00Z",
-      "value": 11654.75,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-14T05:00:00Z",
-      "value": 12103.41,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-14T06:00:00Z",
-      "value": 12242.08,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-14T07:00:00Z",
-      "value": 12299.76,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-14T08:00:00Z",
-      "value": 12108.7,
-      "samples": 20
+      "value": 12086.5,
+      "samples": 2
     },
     {
       "timestamp": "2026-12-14T09:00:00Z",
@@ -850,8 +820,43 @@
     },
     {
       "timestamp": "2026-12-21T01:00:00Z",
-      "value": 9077.51,
-      "samples": 19
+      "value": 9081.47,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-21T02:00:00Z",
+      "value": 9217.03,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-21T03:00:00Z",
+      "value": 9365.46,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-21T04:00:00Z",
+      "value": 9636.51,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-21T05:00:00Z",
+      "value": 9965.12,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-21T06:00:00Z",
+      "value": 10279.95,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-21T07:00:00Z",
+      "value": 10456.24,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-21T08:00:00Z",
+      "value": 10705.96,
+      "samples": 16
     }
   ]
 }
