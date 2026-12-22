@@ -9,46 +9,11 @@
     "description": "Hourly gross electricity consumption across Western (DK1) and Eastern (DK2) Denmark via Energinet.",
     "license": "Energinet / Nord Pool Open Data (CC BY 4.0)",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-22T01:23:52Z",
+    "updated_at_utc": "2026-12-22T08:52:16Z",
     "record_count": 168,
     "file_path": "data/dk_electricity_consumption.json"
   },
   "data": [
-    {
-      "timestamp": "2026-12-15T00:00:00Z",
-      "value": 5947.1,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-15T01:00:00Z",
-      "value": 5880.88,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-15T02:00:00Z",
-      "value": 5354.16,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-15T03:00:00Z",
-      "value": 5038.9,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-15T04:00:00Z",
-      "value": 5012.67,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-15T05:00:00Z",
-      "value": 5278.02,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-15T06:00:00Z",
-      "value": 5879.17,
-      "samples": 24
-    },
     {
       "timestamp": "2026-12-15T07:00:00Z",
       "value": 6062.29,
@@ -852,6 +817,41 @@
     {
       "timestamp": "2026-12-21T23:00:00Z",
       "value": 5280.68,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-22T00:00:00Z",
+      "value": 5375.24,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-22T01:00:00Z",
+      "value": 5055.76,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-22T02:00:00Z",
+      "value": 4611.96,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-22T03:00:00Z",
+      "value": 4216.31,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-22T04:00:00Z",
+      "value": 4080.24,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-22T05:00:00Z",
+      "value": 4405.6,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-22T06:00:00Z",
+      "value": 4839.22,
       "samples": 24
     }
   ]
