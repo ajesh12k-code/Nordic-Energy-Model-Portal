@@ -9,44 +9,14 @@
     "description": "Total electricity consumption in Finland calculated from production and cross-border import/export.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-21T18:55:58Z",
-    "record_count": 168
+    "updated_at_utc": "2026-12-22T01:23:15Z",
+    "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-14T19:00:00Z",
-      "value": 11942.2,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-12-14T20:00:00Z",
-      "value": 11959.75,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-12-14T21:00:00Z",
-      "value": 11854.05,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-12-14T22:00:00Z",
-      "value": 11560.2,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-12-14T23:00:00Z",
-      "value": 11388.68,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-12-15T00:00:00Z",
-      "value": 11370.72,
-      "samples": 4
-    },
-    {
       "timestamp": "2026-12-15T01:00:00Z",
-      "value": 11405.05,
-      "samples": 4
+      "value": 11440.7,
+      "samples": 2
     },
     {
       "timestamp": "2026-12-15T02:00:00Z",
@@ -850,8 +820,43 @@
     },
     {
       "timestamp": "2026-12-21T18:00:00Z",
-      "value": 10870.7,
-      "samples": 3
+      "value": 10858.9,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-21T19:00:00Z",
+      "value": 10609.2,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-21T20:00:00Z",
+      "value": 10634.08,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-21T21:00:00Z",
+      "value": 10352.82,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-21T22:00:00Z",
+      "value": 9912.78,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-21T23:00:00Z",
+      "value": 9605.12,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-22T00:00:00Z",
+      "value": 9426.98,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-22T01:00:00Z",
+      "value": 9381.11,
+      "samples": 1
     }
   ]
 }
