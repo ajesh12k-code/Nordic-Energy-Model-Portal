@@ -9,39 +9,14 @@
     "description": "Total domestic electricity production across all Finnish power plants.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-23T17:15:30Z",
+    "updated_at_utc": "2026-12-23T22:54:59Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-16T17:00:00Z",
-      "value": 11392.74,
-      "samples": 14
-    },
-    {
-      "timestamp": "2026-12-16T18:00:00Z",
-      "value": 11167.94,
-      "samples": 18
-    },
-    {
-      "timestamp": "2026-12-16T19:00:00Z",
-      "value": 10685.63,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-16T20:00:00Z",
-      "value": 10373.61,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-16T21:00:00Z",
-      "value": 10011.9,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-16T22:00:00Z",
-      "value": 9398.67,
-      "samples": 20
+      "value": 9259.92,
+      "samples": 1
     },
     {
       "timestamp": "2026-12-16T23:00:00Z",
@@ -855,8 +830,33 @@
     },
     {
       "timestamp": "2026-12-23T17:00:00Z",
-      "value": 9209.68,
-      "samples": 4
+      "value": 9107.15,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-23T18:00:00Z",
+      "value": 8974.62,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-23T19:00:00Z",
+      "value": 8787.73,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-23T20:00:00Z",
+      "value": 8719.18,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-23T21:00:00Z",
+      "value": 8547.96,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-23T22:00:00Z",
+      "value": 8350.6,
+      "samples": 17
     }
   ]
 }
