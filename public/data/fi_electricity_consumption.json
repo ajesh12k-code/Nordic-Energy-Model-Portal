@@ -9,49 +9,14 @@
     "description": "Total electricity consumption in Finland calculated from production and cross-border import/export.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-23T09:56:31Z",
+    "updated_at_utc": "2026-12-23T17:15:26Z",
     "record_count": 168
   },
   "data": [
     {
-      "timestamp": "2026-12-16T10:00:00Z",
-      "value": 12360.72,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-12-16T11:00:00Z",
-      "value": 12207.78,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-12-16T12:00:00Z",
-      "value": 12099.12,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-12-16T13:00:00Z",
-      "value": 12566.48,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-12-16T14:00:00Z",
-      "value": 12649.77,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-12-16T15:00:00Z",
-      "value": 12641.77,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-12-16T16:00:00Z",
-      "value": 12439.85,
-      "samples": 4
-    },
-    {
       "timestamp": "2026-12-16T17:00:00Z",
-      "value": 12266.07,
-      "samples": 3
+      "value": 12235.05,
+      "samples": 2
     },
     {
       "timestamp": "2026-12-16T18:00:00Z",
@@ -850,8 +815,43 @@
     },
     {
       "timestamp": "2026-12-23T09:00:00Z",
-      "value": 11118.93,
-      "samples": 3
+      "value": 11114.73,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-23T10:00:00Z",
+      "value": 11104.13,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-23T11:00:00Z",
+      "value": 10951.75,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-23T12:00:00Z",
+      "value": 10802.35,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-23T13:00:00Z",
+      "value": 10844.22,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-23T14:00:00Z",
+      "value": 10871.02,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-23T15:00:00Z",
+      "value": 10862.35,
+      "samples": 4
+    },
+    {
+      "timestamp": "2026-12-23T16:00:00Z",
+      "value": 10754.6,
+      "samples": 4
     }
   ]
 }

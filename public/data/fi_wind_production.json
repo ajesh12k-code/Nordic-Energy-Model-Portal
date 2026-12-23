@@ -9,54 +9,14 @@
     "description": "Real-time wind power production in Finland for residual load and renewable penetration modeling.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-23T09:56:37Z",
+    "updated_at_utc": "2026-12-23T17:15:33Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-16T09:00:00Z",
-      "value": 3794.5,
-      "samples": 1
-    },
-    {
-      "timestamp": "2026-12-16T10:00:00Z",
-      "value": 3876.07,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-16T11:00:00Z",
-      "value": 3980.64,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-16T12:00:00Z",
-      "value": 3961.8,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-16T13:00:00Z",
-      "value": 4285.68,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-16T14:00:00Z",
-      "value": 4412.88,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-16T15:00:00Z",
-      "value": 4342.26,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-16T16:00:00Z",
-      "value": 4053.91,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-16T17:00:00Z",
-      "value": 3485.38,
-      "samples": 19
+      "value": 3383.88,
+      "samples": 14
     },
     {
       "timestamp": "2026-12-16T18:00:00Z",
@@ -855,8 +815,48 @@
     },
     {
       "timestamp": "2026-12-23T09:00:00Z",
-      "value": 1504.94,
-      "samples": 17
+      "value": 1501.53,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-23T10:00:00Z",
+      "value": 1429.4,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-23T11:00:00Z",
+      "value": 1257.68,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-23T12:00:00Z",
+      "value": 1110.98,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-23T13:00:00Z",
+      "value": 1012.69,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-23T14:00:00Z",
+      "value": 900.09,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-23T15:00:00Z",
+      "value": 795.89,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-23T16:00:00Z",
+      "value": 706.53,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-23T17:00:00Z",
+      "value": 629.24,
+      "samples": 4
     }
   ]
 }
