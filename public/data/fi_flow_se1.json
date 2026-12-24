@@ -9,49 +9,14 @@
     "description": "Cross-border AC transmission between Finland and Sweden bidding zone SE1 (+ import to FI, - export to SE1).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-24T03:15:12Z",
+    "updated_at_utc": "2026-12-24T10:35:07Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-17T03:00:00Z",
-      "value": -1954.31,
-      "samples": 14
-    },
-    {
-      "timestamp": "2026-12-17T04:00:00Z",
-      "value": -1910.93,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-17T05:00:00Z",
-      "value": -974.83,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-17T06:00:00Z",
-      "value": -1001.6,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-17T07:00:00Z",
-      "value": -1164.53,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-17T08:00:00Z",
-      "value": -1141.81,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-17T09:00:00Z",
-      "value": -975.23,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-17T10:00:00Z",
-      "value": -1138.8,
-      "samples": 20
+      "value": -1200.11,
+      "samples": 8
     },
     {
       "timestamp": "2026-12-17T11:00:00Z",
@@ -855,8 +820,43 @@
     },
     {
       "timestamp": "2026-12-24T03:00:00Z",
-      "value": -1788.77,
-      "samples": 3
+      "value": -1794.31,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-24T04:00:00Z",
+      "value": -1728.35,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-24T05:00:00Z",
+      "value": -1777.42,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-24T06:00:00Z",
+      "value": -1701.86,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-24T07:00:00Z",
+      "value": -1530.34,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-24T08:00:00Z",
+      "value": -1469.94,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-24T09:00:00Z",
+      "value": -1551.99,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-24T10:00:00Z",
+      "value": -1477.34,
+      "samples": 10
     }
   ]
 }
