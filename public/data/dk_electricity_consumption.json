@@ -9,46 +9,11 @@
     "description": "Hourly gross electricity consumption across Western (DK1) and Eastern (DK2) Denmark via Energinet.",
     "license": "Energinet / Nord Pool Open Data (CC BY 4.0)",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-24T10:35:21Z",
+    "updated_at_utc": "2026-12-24T17:44:00Z",
     "record_count": 168,
     "file_path": "data/dk_electricity_consumption.json"
   },
   "data": [
-    {
-      "timestamp": "2026-12-17T09:00:00Z",
-      "value": 5911.91,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-17T10:00:00Z",
-      "value": 5869.38,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-17T11:00:00Z",
-      "value": 5812.44,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-17T12:00:00Z",
-      "value": 5790.75,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-17T13:00:00Z",
-      "value": 5722.6,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-17T14:00:00Z",
-      "value": 5624.36,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-17T15:00:00Z",
-      "value": 5773.46,
-      "samples": 24
-    },
     {
       "timestamp": "2026-12-17T16:00:00Z",
       "value": 5983.49,
@@ -852,6 +817,41 @@
     {
       "timestamp": "2026-12-24T08:00:00Z",
       "value": 4938.77,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-24T09:00:00Z",
+      "value": 5048.84,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-24T10:00:00Z",
+      "value": 5245.64,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-24T11:00:00Z",
+      "value": 5203.34,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-24T12:00:00Z",
+      "value": 5190.34,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-24T13:00:00Z",
+      "value": 5127.39,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-24T14:00:00Z",
+      "value": 5155.17,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-24T15:00:00Z",
+      "value": 5186.34,
       "samples": 24
     }
   ]
