@@ -9,49 +9,14 @@
     "description": "Cross-border transmission between Finnish Lapland and Norway bidding zone NO4 (+ import to FI, - export to NO4).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-25T03:05:30Z",
-    "record_count": 168
+    "updated_at_utc": "2026-12-25T10:29:04Z",
+    "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-18T03:00:00Z",
-      "value": -37.53,
-      "samples": 18
-    },
-    {
-      "timestamp": "2026-12-18T04:00:00Z",
-      "value": -45.74,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-18T05:00:00Z",
-      "value": -43.38,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-18T06:00:00Z",
-      "value": -37.36,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-18T07:00:00Z",
-      "value": -30.74,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-18T08:00:00Z",
-      "value": -33.48,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-18T09:00:00Z",
-      "value": -32.04,
-      "samples": 19
-    },
-    {
       "timestamp": "2026-12-18T10:00:00Z",
-      "value": -33.33,
-      "samples": 19
+      "value": -32.91,
+      "samples": 9
     },
     {
       "timestamp": "2026-12-18T11:00:00Z",
@@ -852,6 +817,46 @@
       "timestamp": "2026-12-25T02:00:00Z",
       "value": 1.0,
       "samples": 20
+    },
+    {
+      "timestamp": "2026-12-25T03:00:00Z",
+      "value": 1.54,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-25T04:00:00Z",
+      "value": -6.77,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-25T05:00:00Z",
+      "value": -6.22,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-25T06:00:00Z",
+      "value": -12.88,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-25T07:00:00Z",
+      "value": -29.62,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-25T08:00:00Z",
+      "value": -26.74,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-25T09:00:00Z",
+      "value": -28.66,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-25T10:00:00Z",
+      "value": -37.65,
+      "samples": 8
     }
   ]
 }
