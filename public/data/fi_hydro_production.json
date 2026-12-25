@@ -9,39 +9,14 @@
     "description": "Real-time hydro power generation in Finland providing flexible dispatch and frequency balancing.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-25T17:44:33Z",
+    "updated_at_utc": "2026-12-25T22:53:09Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-18T17:00:00Z",
-      "value": 1998.78,
-      "samples": 5
-    },
-    {
-      "timestamp": "2026-12-18T18:00:00Z",
-      "value": 1881.24,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-18T19:00:00Z",
-      "value": 1828.27,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-18T20:00:00Z",
-      "value": 1748.77,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-12-18T21:00:00Z",
-      "value": 1636.25,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-18T22:00:00Z",
-      "value": 1510.24,
-      "samples": 20
+      "value": 1606.01,
+      "samples": 2
     },
     {
       "timestamp": "2026-12-18T23:00:00Z",
@@ -855,8 +830,33 @@
     },
     {
       "timestamp": "2026-12-25T17:00:00Z",
-      "value": 1627.25,
-      "samples": 14
+      "value": 1617.29,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-25T18:00:00Z",
+      "value": 1561.65,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-25T19:00:00Z",
+      "value": 1559.26,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-25T20:00:00Z",
+      "value": 1594.27,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-25T21:00:00Z",
+      "value": 1611.2,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-25T22:00:00Z",
+      "value": 1548.23,
+      "samples": 16
     }
   ]
 }
