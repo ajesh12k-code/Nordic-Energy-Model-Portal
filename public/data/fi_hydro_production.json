@@ -9,49 +9,14 @@
     "description": "Real-time hydro power generation in Finland providing flexible dispatch and frequency balancing.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-25T10:28:44Z",
+    "updated_at_utc": "2026-12-25T17:44:33Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-18T10:00:00Z",
-      "value": 2025.5,
-      "samples": 9
-    },
-    {
-      "timestamp": "2026-12-18T11:00:00Z",
-      "value": 2010.56,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-18T12:00:00Z",
-      "value": 1957.11,
-      "samples": 18
-    },
-    {
-      "timestamp": "2026-12-18T13:00:00Z",
-      "value": 2019.6,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-12-18T14:00:00Z",
-      "value": 2041.19,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-12-18T15:00:00Z",
-      "value": 2072.31,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-18T16:00:00Z",
-      "value": 1960.5,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-18T17:00:00Z",
-      "value": 1989.26,
-      "samples": 20
+      "value": 1998.78,
+      "samples": 5
     },
     {
       "timestamp": "2026-12-18T18:00:00Z",
@@ -855,8 +820,43 @@
     },
     {
       "timestamp": "2026-12-25T10:00:00Z",
-      "value": 1539.59,
-      "samples": 8
+      "value": 1538.69,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-25T11:00:00Z",
+      "value": 1541.51,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-25T12:00:00Z",
+      "value": 1536.78,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-25T13:00:00Z",
+      "value": 1534.62,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-25T14:00:00Z",
+      "value": 1544.48,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-25T15:00:00Z",
+      "value": 1563.31,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-25T16:00:00Z",
+      "value": 1616.06,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-25T17:00:00Z",
+      "value": 1627.25,
+      "samples": 14
     }
   ]
 }
