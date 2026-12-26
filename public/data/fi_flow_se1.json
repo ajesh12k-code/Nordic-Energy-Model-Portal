@@ -9,44 +9,14 @@
     "description": "Cross-border AC transmission between Finland and Sweden bidding zone SE1 (+ import to FI, - export to SE1).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-26T02:59:21Z",
-    "record_count": 168
+    "updated_at_utc": "2026-12-26T09:55:59Z",
+    "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-19T03:00:00Z",
-      "value": -1125.71,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-12-19T04:00:00Z",
-      "value": -1252.94,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-19T05:00:00Z",
-      "value": -1463.93,
-      "samples": 18
-    },
-    {
-      "timestamp": "2026-12-19T06:00:00Z",
-      "value": -1297.32,
-      "samples": 18
-    },
-    {
-      "timestamp": "2026-12-19T07:00:00Z",
-      "value": -1214.76,
-      "samples": 18
-    },
-    {
-      "timestamp": "2026-12-19T08:00:00Z",
-      "value": -1167.26,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-19T09:00:00Z",
-      "value": -905.09,
-      "samples": 19
+      "value": -813.86,
+      "samples": 1
     },
     {
       "timestamp": "2026-12-19T10:00:00Z",
@@ -850,8 +820,43 @@
     },
     {
       "timestamp": "2026-12-26T02:00:00Z",
-      "value": -178.14,
-      "samples": 19
+      "value": -168.16,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T03:00:00Z",
+      "value": 21.93,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T04:00:00Z",
+      "value": 186.03,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T05:00:00Z",
+      "value": -302.85,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T06:00:00Z",
+      "value": -783.6,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T07:00:00Z",
+      "value": -767.87,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T08:00:00Z",
+      "value": -591.53,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T09:00:00Z",
+      "value": -319.3,
+      "samples": 17
     }
   ]
 }

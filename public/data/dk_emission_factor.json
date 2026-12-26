@@ -9,46 +9,11 @@
     "description": "Hourly grid CO2 emission intensity in Denmark averaged across DK1 and DK2 via Energinet.",
     "license": "Energinet / Nord Pool Open Data (CC BY 4.0)",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-26T02:59:38Z",
+    "updated_at_utc": "2026-12-26T09:56:16Z",
     "record_count": 168,
     "file_path": "data/dk_emission_factor.json"
   },
   "data": [
-    {
-      "timestamp": "2026-12-19T01:00:00Z",
-      "value": 72.42,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-19T02:00:00Z",
-      "value": 65.33,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-19T03:00:00Z",
-      "value": 77.42,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-19T04:00:00Z",
-      "value": 85.96,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-19T05:00:00Z",
-      "value": 86.17,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-19T06:00:00Z",
-      "value": 68.67,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-19T07:00:00Z",
-      "value": 88.96,
-      "samples": 24
-    },
     {
       "timestamp": "2026-12-19T08:00:00Z",
       "value": 94.12,
@@ -852,6 +817,41 @@
     {
       "timestamp": "2026-12-26T00:00:00Z",
       "value": 41.29,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-26T01:00:00Z",
+      "value": 39.46,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-26T02:00:00Z",
+      "value": 40.08,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-26T03:00:00Z",
+      "value": 32.88,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-26T04:00:00Z",
+      "value": 30.58,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-26T05:00:00Z",
+      "value": 28.88,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-26T06:00:00Z",
+      "value": 27.54,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-26T07:00:00Z",
+      "value": 24.92,
       "samples": 24
     }
   ]

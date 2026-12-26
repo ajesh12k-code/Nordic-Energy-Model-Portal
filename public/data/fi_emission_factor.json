@@ -9,44 +9,14 @@
     "description": "Real-time carbon intensity of electricity consumed in Finland including cross-border net imports.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-26T02:59:34Z",
-    "record_count": 168
+    "updated_at_utc": "2026-12-26T09:56:11Z",
+    "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-19T03:00:00Z",
-      "value": 20.06,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-12-19T04:00:00Z",
-      "value": 20.0,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-19T05:00:00Z",
-      "value": 20.14,
-      "samples": 17
-    },
-    {
-      "timestamp": "2026-12-19T06:00:00Z",
-      "value": 20.31,
-      "samples": 18
-    },
-    {
-      "timestamp": "2026-12-19T07:00:00Z",
-      "value": 20.98,
-      "samples": 18
-    },
-    {
-      "timestamp": "2026-12-19T08:00:00Z",
-      "value": 22.25,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-19T09:00:00Z",
-      "value": 23.91,
-      "samples": 19
+      "value": 24.67,
+      "samples": 1
     },
     {
       "timestamp": "2026-12-19T10:00:00Z",
@@ -850,8 +820,43 @@
     },
     {
       "timestamp": "2026-12-26T02:00:00Z",
-      "value": 16.49,
-      "samples": 19
+      "value": 16.5,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T03:00:00Z",
+      "value": 17.12,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T04:00:00Z",
+      "value": 16.98,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T05:00:00Z",
+      "value": 17.11,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T06:00:00Z",
+      "value": 17.15,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T07:00:00Z",
+      "value": 16.89,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T08:00:00Z",
+      "value": 16.5,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T09:00:00Z",
+      "value": 15.96,
+      "samples": 17
     }
   ]
 }

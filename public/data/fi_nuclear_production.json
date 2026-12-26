@@ -9,44 +9,14 @@
     "description": "Baseload nuclear power generation across Finnish reactors.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-26T02:59:06Z",
-    "record_count": 168
+    "updated_at_utc": "2026-12-26T09:55:45Z",
+    "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-19T03:00:00Z",
-      "value": 4237.97,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-12-19T04:00:00Z",
-      "value": 4238.05,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-19T05:00:00Z",
-      "value": 4238.47,
-      "samples": 17
-    },
-    {
-      "timestamp": "2026-12-19T06:00:00Z",
-      "value": 4239.23,
-      "samples": 18
-    },
-    {
-      "timestamp": "2026-12-19T07:00:00Z",
-      "value": 4238.96,
-      "samples": 18
-    },
-    {
-      "timestamp": "2026-12-19T08:00:00Z",
-      "value": 4238.59,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-19T09:00:00Z",
-      "value": 4238.89,
-      "samples": 19
+      "value": 4238.95,
+      "samples": 1
     },
     {
       "timestamp": "2026-12-19T10:00:00Z",
@@ -850,8 +820,43 @@
     },
     {
       "timestamp": "2026-12-26T02:00:00Z",
-      "value": 4161.25,
-      "samples": 18
+      "value": 4161.29,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T03:00:00Z",
+      "value": 4160.56,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T04:00:00Z",
+      "value": 4160.42,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T05:00:00Z",
+      "value": 4159.57,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T06:00:00Z",
+      "value": 4161.02,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T07:00:00Z",
+      "value": 4160.42,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T08:00:00Z",
+      "value": 4160.4,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T09:00:00Z",
+      "value": 4157.95,
+      "samples": 17
     }
   ]
 }
