@@ -9,35 +9,10 @@
     "description": "Combined heat and power electricity produced alongside municipal district heating.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-25T22:53:11Z",
-    "record_count": 169
+    "updated_at_utc": "2026-12-26T02:59:12Z",
+    "record_count": 168
   },
   "data": [
-    {
-      "timestamp": "2026-12-18T22:00:00Z",
-      "value": 374.64,
-      "samples": 2
-    },
-    {
-      "timestamp": "2026-12-18T23:00:00Z",
-      "value": 352.06,
-      "samples": 17
-    },
-    {
-      "timestamp": "2026-12-19T00:00:00Z",
-      "value": 354.31,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-19T01:00:00Z",
-      "value": 378.63,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-12-19T02:00:00Z",
-      "value": 379.64,
-      "samples": 19
-    },
     {
       "timestamp": "2026-12-19T03:00:00Z",
       "value": 380.78,
@@ -855,8 +830,28 @@
     },
     {
       "timestamp": "2026-12-25T22:00:00Z",
-      "value": 177.7,
-      "samples": 16
+      "value": 177.44,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-25T23:00:00Z",
+      "value": 179.93,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T00:00:00Z",
+      "value": 175.63,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T01:00:00Z",
+      "value": 176.53,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T02:00:00Z",
+      "value": 177.58,
+      "samples": 18
     }
   ]
 }
