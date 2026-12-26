@@ -9,49 +9,14 @@
     "description": "Subsea EstLink 1 & 2 HVDC transmission between Finland and Estonia (+ import to FI, - export to EE).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-26T09:56:08Z",
+    "updated_at_utc": "2026-12-26T16:23:51Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-19T09:00:00Z",
-      "value": 993.45,
-      "samples": 1
-    },
-    {
-      "timestamp": "2026-12-19T10:00:00Z",
-      "value": 991.76,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-19T11:00:00Z",
-      "value": 994.24,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-19T12:00:00Z",
-      "value": 1002.24,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-19T13:00:00Z",
-      "value": 1010.35,
-      "samples": 19
-    },
-    {
-      "timestamp": "2026-12-19T14:00:00Z",
-      "value": 969.82,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-19T15:00:00Z",
-      "value": 968.6,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-19T16:00:00Z",
-      "value": 915.55,
-      "samples": 20
+      "value": 895.4,
+      "samples": 12
     },
     {
       "timestamp": "2026-12-19T17:00:00Z",
@@ -855,8 +820,43 @@
     },
     {
       "timestamp": "2026-12-26T09:00:00Z",
-      "value": 766.61,
-      "samples": 17
+      "value": 777.75,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T10:00:00Z",
+      "value": 705.29,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T11:00:00Z",
+      "value": 628.76,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T12:00:00Z",
+      "value": 775.77,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T13:00:00Z",
+      "value": 784.01,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T14:00:00Z",
+      "value": 726.94,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T15:00:00Z",
+      "value": 657.41,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-26T16:00:00Z",
+      "value": 766.9,
+      "samples": 6
     }
   ]
 }
