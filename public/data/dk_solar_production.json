@@ -9,46 +9,11 @@
     "description": "Hourly solar photovoltaic generation across Denmark via Energinet.",
     "license": "Energinet / Nord Pool Open Data (CC BY 4.0)",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-27T00:45:55Z",
+    "updated_at_utc": "2026-12-27T07:12:54Z",
     "record_count": 168,
     "file_path": "data/dk_solar_production.json"
   },
   "data": [
-    {
-      "timestamp": "2026-12-19T23:00:00Z",
-      "value": 4.11,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-20T00:00:00Z",
-      "value": 4.28,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-20T01:00:00Z",
-      "value": 4.39,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-20T02:00:00Z",
-      "value": 4.17,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-20T03:00:00Z",
-      "value": 4.02,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-20T04:00:00Z",
-      "value": 4.1,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-20T05:00:00Z",
-      "value": 4.02,
-      "samples": 24
-    },
     {
       "timestamp": "2026-12-20T06:00:00Z",
       "value": 4.05,
@@ -853,6 +818,41 @@
       "timestamp": "2026-12-26T22:00:00Z",
       "value": 11.37,
       "samples": 22
+    },
+    {
+      "timestamp": "2026-12-26T23:00:00Z",
+      "value": 34.37,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "value": 36.54,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-27T01:00:00Z",
+      "value": 4.96,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-27T02:00:00Z",
+      "value": 16.51,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-27T03:00:00Z",
+      "value": 29.56,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-27T04:00:00Z",
+      "value": 5.47,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-27T05:00:00Z",
+      "value": 4.49,
+      "samples": 24
     }
   ]
 }

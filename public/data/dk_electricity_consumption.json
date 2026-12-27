@@ -9,46 +9,11 @@
     "description": "Hourly gross electricity consumption across Western (DK1) and Eastern (DK2) Denmark via Energinet.",
     "license": "Energinet / Nord Pool Open Data (CC BY 4.0)",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-27T00:45:53Z",
+    "updated_at_utc": "2026-12-27T07:12:52Z",
     "record_count": 168,
     "file_path": "data/dk_electricity_consumption.json"
   },
   "data": [
-    {
-      "timestamp": "2026-12-19T23:00:00Z",
-      "value": 4772.75,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-20T00:00:00Z",
-      "value": 5119.78,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-20T01:00:00Z",
-      "value": 4857.15,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-20T02:00:00Z",
-      "value": 4693.66,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-20T03:00:00Z",
-      "value": 4296.16,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-20T04:00:00Z",
-      "value": 3983.17,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-20T05:00:00Z",
-      "value": 3896.58,
-      "samples": 24
-    },
     {
       "timestamp": "2026-12-20T06:00:00Z",
       "value": 4173.98,
@@ -853,6 +818,41 @@
       "timestamp": "2026-12-26T22:00:00Z",
       "value": 5556.73,
       "samples": 22
+    },
+    {
+      "timestamp": "2026-12-26T23:00:00Z",
+      "value": 5999.52,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "value": 6061.54,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-27T01:00:00Z",
+      "value": 6124.94,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-27T02:00:00Z",
+      "value": 6112.67,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-27T03:00:00Z",
+      "value": 5760.39,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-27T04:00:00Z",
+      "value": 5370.09,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-27T05:00:00Z",
+      "value": 5195.56,
+      "samples": 24
     }
   ]
 }
