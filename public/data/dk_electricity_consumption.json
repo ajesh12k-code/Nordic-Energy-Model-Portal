@@ -9,31 +9,11 @@
     "description": "Hourly gross electricity consumption across Western (DK1) and Eastern (DK2) Denmark via Energinet.",
     "license": "Energinet / Nord Pool Open Data (CC BY 4.0)",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-26T20:52:54Z",
+    "updated_at_utc": "2026-12-27T00:45:53Z",
     "record_count": 168,
     "file_path": "data/dk_electricity_consumption.json"
   },
   "data": [
-    {
-      "timestamp": "2026-12-19T19:00:00Z",
-      "value": 4846.79,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-19T20:00:00Z",
-      "value": 4763.68,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-19T21:00:00Z",
-      "value": 4640.55,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-19T22:00:00Z",
-      "value": 4573.88,
-      "samples": 24
-    },
     {
       "timestamp": "2026-12-19T23:00:00Z",
       "value": 4772.75,
@@ -853,6 +833,26 @@
       "timestamp": "2026-12-26T18:00:00Z",
       "value": 5756.25,
       "samples": 24
+    },
+    {
+      "timestamp": "2026-12-26T19:00:00Z",
+      "value": 5574.58,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-26T20:00:00Z",
+      "value": 5556.64,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-26T21:00:00Z",
+      "value": 5638.06,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-26T22:00:00Z",
+      "value": 5556.73,
+      "samples": 22
     }
   ]
 }
