@@ -9,34 +9,14 @@
     "description": "Cross-border transmission between Finnish Lapland and Norway bidding zone NO4 (+ import to FI, - export to NO4).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-27T19:45:35Z",
+    "updated_at_utc": "2026-12-27T23:51:26Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-20T19:00:00Z",
-      "value": -46.4,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-12-20T20:00:00Z",
-      "value": -46.15,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-20T21:00:00Z",
-      "value": -43.21,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-20T22:00:00Z",
-      "value": -43.19,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-20T23:00:00Z",
-      "value": -46.87,
-      "samples": 20
+      "value": -45.89,
+      "samples": 2
     },
     {
       "timestamp": "2026-12-21T00:00:00Z",
@@ -855,8 +835,28 @@
     },
     {
       "timestamp": "2026-12-27T19:00:00Z",
-      "value": -14.09,
-      "samples": 14
+      "value": -12.99,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-27T20:00:00Z",
+      "value": -2.15,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-27T21:00:00Z",
+      "value": 22.45,
+      "samples": 19
+    },
+    {
+      "timestamp": "2026-12-27T22:00:00Z",
+      "value": -4.95,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-27T23:00:00Z",
+      "value": -4.02,
+      "samples": 16
     }
   ]
 }
