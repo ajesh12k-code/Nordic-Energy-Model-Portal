@@ -9,46 +9,11 @@
     "description": "Combined Danish onshore and offshore wind turbine electricity generation via Energinet.",
     "license": "Energinet / Nord Pool Open Data (CC BY 4.0)",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-27T23:51:35Z",
+    "updated_at_utc": "2026-12-28T06:27:37Z",
     "record_count": 168,
     "file_path": "data/dk_wind_production.json"
   },
   "data": [
-    {
-      "timestamp": "2026-12-20T22:00:00Z",
-      "value": 165.15,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-20T23:00:00Z",
-      "value": 115.42,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-21T00:00:00Z",
-      "value": 81.56,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-21T01:00:00Z",
-      "value": 77.68,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-21T02:00:00Z",
-      "value": 77.24,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-21T03:00:00Z",
-      "value": 111.15,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-21T04:00:00Z",
-      "value": 130.68,
-      "samples": 24
-    },
     {
       "timestamp": "2026-12-21T05:00:00Z",
       "value": 188.56,
@@ -852,6 +817,41 @@
     {
       "timestamp": "2026-12-27T21:00:00Z",
       "value": 6198.3,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-27T22:00:00Z",
+      "value": 5925.03,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-27T23:00:00Z",
+      "value": 5409.39,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00Z",
+      "value": 4699.68,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-28T01:00:00Z",
+      "value": 3981.2,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-28T02:00:00Z",
+      "value": 3797.52,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-28T03:00:00Z",
+      "value": 3751.74,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-28T04:00:00Z",
+      "value": 3814.88,
       "samples": 24
     }
   ]
