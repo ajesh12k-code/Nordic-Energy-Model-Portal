@@ -9,54 +9,14 @@
     "description": "Baseload nuclear power generation across Finnish reactors.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-29T01:52:32Z",
+    "updated_at_utc": "2026-12-29T09:32:35Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-22T01:00:00Z",
-      "value": 4132.94,
-      "samples": 2
-    },
-    {
-      "timestamp": "2026-12-22T02:00:00Z",
-      "value": 4135.59,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-22T03:00:00Z",
-      "value": 4135.0,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-22T04:00:00Z",
-      "value": 4133.99,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-22T05:00:00Z",
-      "value": 4134.91,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-22T06:00:00Z",
-      "value": 4135.15,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-22T07:00:00Z",
-      "value": 4135.33,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-22T08:00:00Z",
-      "value": 4139.54,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-22T09:00:00Z",
-      "value": 4142.34,
-      "samples": 20
+      "value": 4140.52,
+      "samples": 9
     },
     {
       "timestamp": "2026-12-22T10:00:00Z",
@@ -855,8 +815,48 @@
     },
     {
       "timestamp": "2026-12-29T01:00:00Z",
-      "value": 4237.73,
-      "samples": 16
+      "value": 4237.69,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-29T02:00:00Z",
+      "value": 4237.16,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-29T03:00:00Z",
+      "value": 4237.11,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-29T04:00:00Z",
+      "value": 4236.08,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-29T05:00:00Z",
+      "value": 4236.43,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-29T06:00:00Z",
+      "value": 4235.02,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-29T07:00:00Z",
+      "value": 4041.63,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-29T08:00:00Z",
+      "value": 3938.57,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-29T09:00:00Z",
+      "value": 3977.16,
+      "samples": 10
     }
   ]
 }
