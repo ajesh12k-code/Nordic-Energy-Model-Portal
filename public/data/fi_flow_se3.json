@@ -9,59 +9,14 @@
     "description": "Subsea HVDC transmission between Finland and Sweden bidding zone SE3 (+ import to FI, - export to SE3).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-30T06:21:41Z",
+    "updated_at_utc": "2026-12-30T15:07:34Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-23T06:00:00Z",
-      "value": -1138.26,
-      "samples": 12
-    },
-    {
-      "timestamp": "2026-12-23T07:00:00Z",
-      "value": -1189.53,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-23T08:00:00Z",
-      "value": -1134.97,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-23T09:00:00Z",
-      "value": -1056.63,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-23T10:00:00Z",
-      "value": -968.24,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-23T11:00:00Z",
-      "value": -605.04,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-23T12:00:00Z",
-      "value": -405.36,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-23T13:00:00Z",
-      "value": -401.85,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-23T14:00:00Z",
-      "value": -569.6,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-23T15:00:00Z",
-      "value": -374.28,
-      "samples": 20
+      "value": -361.37,
+      "samples": 17
     },
     {
       "timestamp": "2026-12-23T16:00:00Z",
@@ -855,8 +810,53 @@
     },
     {
       "timestamp": "2026-12-30T06:00:00Z",
-      "value": -499.0,
-      "samples": 6
+      "value": -474.93,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-30T07:00:00Z",
+      "value": -594.66,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-30T08:00:00Z",
+      "value": -613.93,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-30T09:00:00Z",
+      "value": -546.4,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-30T10:00:00Z",
+      "value": -539.0,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-30T11:00:00Z",
+      "value": -283.63,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-30T12:00:00Z",
+      "value": -359.23,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-30T13:00:00Z",
+      "value": -287.01,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-30T14:00:00Z",
+      "value": -382.83,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-30T15:00:00Z",
+      "value": -281.52,
+      "samples": 1
     }
   ]
 }
