@@ -9,51 +9,11 @@
     "description": "Hourly grid CO2 emission intensity in Denmark averaged across DK1 and DK2 via Energinet.",
     "license": "Energinet / Nord Pool Open Data (CC BY 4.0)",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-31T10:52:19Z",
+    "updated_at_utc": "2026-12-31T18:44:22Z",
     "record_count": 168,
     "file_path": "data/dk_emission_factor.json"
   },
   "data": [
-    {
-      "timestamp": "2026-12-24T09:00:00Z",
-      "value": 67.21,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-24T10:00:00Z",
-      "value": 71.67,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-24T11:00:00Z",
-      "value": 95.46,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-24T12:00:00Z",
-      "value": 110.38,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-24T13:00:00Z",
-      "value": 117.29,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-24T14:00:00Z",
-      "value": 121.21,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-24T15:00:00Z",
-      "value": 106.46,
-      "samples": 24
-    },
-    {
-      "timestamp": "2026-12-24T16:00:00Z",
-      "value": 119.83,
-      "samples": 24
-    },
     {
       "timestamp": "2026-12-24T17:00:00Z",
       "value": 122.83,
@@ -852,6 +812,46 @@
     {
       "timestamp": "2026-12-31T08:00:00Z",
       "value": 77.38,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-31T09:00:00Z",
+      "value": 94.17,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-31T10:00:00Z",
+      "value": 100.33,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-31T11:00:00Z",
+      "value": 115.83,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-31T12:00:00Z",
+      "value": 113.5,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-31T13:00:00Z",
+      "value": 120.96,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-31T14:00:00Z",
+      "value": 123.17,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-31T15:00:00Z",
+      "value": 130.5,
+      "samples": 24
+    },
+    {
+      "timestamp": "2026-12-31T16:00:00Z",
+      "value": 110.08,
       "samples": 24
     }
   ]
