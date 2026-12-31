@@ -9,54 +9,14 @@
     "description": "Real-time carbon intensity of electricity consumed in Finland including cross-border net imports.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2026-12-31T02:41:06Z",
+    "updated_at_utc": "2026-12-31T10:52:14Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-24T02:00:00Z",
-      "value": 23.91,
-      "samples": 6
-    },
-    {
-      "timestamp": "2026-12-24T03:00:00Z",
-      "value": 24.22,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-24T04:00:00Z",
-      "value": 25.24,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-24T05:00:00Z",
-      "value": 25.93,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-24T06:00:00Z",
-      "value": 26.81,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-24T07:00:00Z",
-      "value": 27.84,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-24T08:00:00Z",
-      "value": 28.51,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-24T09:00:00Z",
-      "value": 28.47,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-24T10:00:00Z",
-      "value": 28.48,
-      "samples": 20
+      "value": 28.14,
+      "samples": 2
     },
     {
       "timestamp": "2026-12-24T11:00:00Z",
@@ -855,8 +815,48 @@
     },
     {
       "timestamp": "2026-12-31T02:00:00Z",
-      "value": 24.74,
-      "samples": 13
+      "value": 24.87,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-31T03:00:00Z",
+      "value": 25.29,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-31T04:00:00Z",
+      "value": 25.37,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-31T05:00:00Z",
+      "value": 25.6,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-31T06:00:00Z",
+      "value": 25.65,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-31T07:00:00Z",
+      "value": 24.96,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-31T08:00:00Z",
+      "value": 24.94,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-31T09:00:00Z",
+      "value": 24.92,
+      "samples": 20
+    },
+    {
+      "timestamp": "2026-12-31T10:00:00Z",
+      "value": 24.89,
+      "samples": 16
     }
   ]
 }
