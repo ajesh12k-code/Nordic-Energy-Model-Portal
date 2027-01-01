@@ -9,54 +9,14 @@
     "description": "Real-time net cross-border electricity exchange (+ indicates net import into Finland; - indicates net export).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2027-01-01T00:32:58Z",
+    "updated_at_utc": "2027-01-01T08:16:41Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-25T00:00:00Z",
-      "value": -312.9,
-      "samples": 9
-    },
-    {
-      "timestamp": "2026-12-25T01:00:00Z",
-      "value": -225.55,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T02:00:00Z",
-      "value": -259.92,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T03:00:00Z",
-      "value": -393.33,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T04:00:00Z",
-      "value": -591.75,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T05:00:00Z",
-      "value": -239.69,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T06:00:00Z",
-      "value": -174.78,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T07:00:00Z",
-      "value": -88.07,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-25T08:00:00Z",
-      "value": -99.19,
-      "samples": 20
+      "value": -139.64,
+      "samples": 14
     },
     {
       "timestamp": "2026-12-25T09:00:00Z",
@@ -855,8 +815,48 @@
     },
     {
       "timestamp": "2027-01-01T00:00:00Z",
-      "value": 648.9,
-      "samples": 9
+      "value": 730.76,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T01:00:00Z",
+      "value": 927.38,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T02:00:00Z",
+      "value": 890.46,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T03:00:00Z",
+      "value": 720.93,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T04:00:00Z",
+      "value": 428.53,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T05:00:00Z",
+      "value": 299.43,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T06:00:00Z",
+      "value": 347.74,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T07:00:00Z",
+      "value": 174.37,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T08:00:00Z",
+      "value": -45.7,
+      "samples": 4
     }
   ]
 }

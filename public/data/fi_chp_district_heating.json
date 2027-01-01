@@ -9,54 +9,14 @@
     "description": "Combined heat and power electricity produced alongside municipal district heating.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2027-01-01T00:32:52Z",
+    "updated_at_utc": "2027-01-01T08:16:35Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-25T00:00:00Z",
-      "value": 266.67,
-      "samples": 9
-    },
-    {
-      "timestamp": "2026-12-25T01:00:00Z",
-      "value": 238.95,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T02:00:00Z",
-      "value": 205.68,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T03:00:00Z",
-      "value": 203.31,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T04:00:00Z",
-      "value": 182.46,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T05:00:00Z",
-      "value": 184.33,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T06:00:00Z",
-      "value": 180.4,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T07:00:00Z",
-      "value": 181.57,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-25T08:00:00Z",
-      "value": 187.3,
-      "samples": 20
+      "value": 184.67,
+      "samples": 14
     },
     {
       "timestamp": "2026-12-25T09:00:00Z",
@@ -855,8 +815,48 @@
     },
     {
       "timestamp": "2027-01-01T00:00:00Z",
-      "value": 582.93,
-      "samples": 9
+      "value": 584.68,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T01:00:00Z",
+      "value": 595.7,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T02:00:00Z",
+      "value": 606.14,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T03:00:00Z",
+      "value": 608.06,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T04:00:00Z",
+      "value": 624.63,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T05:00:00Z",
+      "value": 652.06,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T06:00:00Z",
+      "value": 683.02,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T07:00:00Z",
+      "value": 696.69,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T08:00:00Z",
+      "value": 702.03,
+      "samples": 4
     }
   ]
 }

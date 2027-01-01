@@ -9,54 +9,14 @@
     "description": "Cross-border transmission between Finnish Lapland and Norway bidding zone NO4 (+ import to FI, - export to NO4).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2027-01-01T00:33:08Z",
+    "updated_at_utc": "2027-01-01T08:16:50Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-25T00:00:00Z",
-      "value": 9.43,
-      "samples": 8
-    },
-    {
-      "timestamp": "2026-12-25T01:00:00Z",
-      "value": 8.55,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T02:00:00Z",
-      "value": 1.0,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T03:00:00Z",
-      "value": 1.54,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T04:00:00Z",
-      "value": -6.77,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T05:00:00Z",
-      "value": -6.22,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T06:00:00Z",
-      "value": -12.88,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T07:00:00Z",
-      "value": -29.62,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-25T08:00:00Z",
-      "value": -26.74,
-      "samples": 20
+      "value": -25.84,
+      "samples": 14
     },
     {
       "timestamp": "2026-12-25T09:00:00Z",
@@ -855,8 +815,48 @@
     },
     {
       "timestamp": "2027-01-01T00:00:00Z",
-      "value": 26.47,
-      "samples": 9
+      "value": 26.96,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T01:00:00Z",
+      "value": 26.65,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T02:00:00Z",
+      "value": 29.15,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T03:00:00Z",
+      "value": 33.77,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T04:00:00Z",
+      "value": 36.04,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T05:00:00Z",
+      "value": 39.28,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T06:00:00Z",
+      "value": 41.55,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T07:00:00Z",
+      "value": 46.42,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T08:00:00Z",
+      "value": 43.68,
+      "samples": 4
     }
   ]
 }

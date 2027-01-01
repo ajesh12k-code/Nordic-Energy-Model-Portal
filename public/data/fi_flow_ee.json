@@ -9,54 +9,14 @@
     "description": "Subsea EstLink 1 & 2 HVDC transmission between Finland and Estonia (+ import to FI, - export to EE).",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2027-01-01T00:33:11Z",
+    "updated_at_utc": "2027-01-01T08:16:53Z",
     "record_count": 169
   },
   "data": [
     {
-      "timestamp": "2026-12-25T00:00:00Z",
-      "value": 1021.53,
-      "samples": 8
-    },
-    {
-      "timestamp": "2026-12-25T01:00:00Z",
-      "value": 1030.4,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T02:00:00Z",
-      "value": 1022.35,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T03:00:00Z",
-      "value": 1019.53,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T04:00:00Z",
-      "value": 1008.36,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T05:00:00Z",
-      "value": 1013.79,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T06:00:00Z",
-      "value": 1021.65,
-      "samples": 20
-    },
-    {
-      "timestamp": "2026-12-25T07:00:00Z",
-      "value": 1006.43,
-      "samples": 20
-    },
-    {
       "timestamp": "2026-12-25T08:00:00Z",
-      "value": 1028.97,
-      "samples": 20
+      "value": 1030.51,
+      "samples": 14
     },
     {
       "timestamp": "2026-12-25T09:00:00Z",
@@ -855,8 +815,48 @@
     },
     {
       "timestamp": "2027-01-01T00:00:00Z",
-      "value": 841.01,
-      "samples": 9
+      "value": 807.63,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T01:00:00Z",
+      "value": 907.14,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T02:00:00Z",
+      "value": 926.4,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T03:00:00Z",
+      "value": 858.87,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T04:00:00Z",
+      "value": 553.45,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T05:00:00Z",
+      "value": 368.37,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T06:00:00Z",
+      "value": 345.78,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T07:00:00Z",
+      "value": 152.56,
+      "samples": 20
+    },
+    {
+      "timestamp": "2027-01-01T08:00:00Z",
+      "value": 413.72,
+      "samples": 4
     }
   ]
 }
