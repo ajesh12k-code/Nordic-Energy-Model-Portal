@@ -9,49 +9,14 @@
     "description": "Total electricity consumption in Finland calculated from production and cross-border import/export.",
     "license": "CC BY 4.0",
     "resolution": "1h",
-    "updated_at_utc": "2027-01-01T23:35:51Z",
-    "record_count": 169
+    "updated_at_utc": "2027-01-02T06:08:03Z",
+    "record_count": 168
   },
   "data": [
     {
-      "timestamp": "2026-12-25T23:00:00Z",
-      "value": 10038.6,
-      "samples": 1
-    },
-    {
-      "timestamp": "2026-12-26T00:00:00Z",
-      "value": 9910.43,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-12-26T01:00:00Z",
-      "value": 9721.64,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-12-26T02:00:00Z",
-      "value": 9595.61,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-12-26T03:00:00Z",
-      "value": 9611.81,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-12-26T04:00:00Z",
-      "value": 9774.72,
-      "samples": 4
-    },
-    {
-      "timestamp": "2026-12-26T05:00:00Z",
-      "value": 9928.38,
-      "samples": 4
-    },
-    {
       "timestamp": "2026-12-26T06:00:00Z",
-      "value": 10058.15,
-      "samples": 4
+      "value": 10064.97,
+      "samples": 3
     },
     {
       "timestamp": "2026-12-26T07:00:00Z",
@@ -855,8 +820,38 @@
     },
     {
       "timestamp": "2027-01-01T23:00:00Z",
-      "value": 10010.7,
-      "samples": 2
+      "value": 9979.5,
+      "samples": 4
+    },
+    {
+      "timestamp": "2027-01-02T00:00:00Z",
+      "value": 9700.39,
+      "samples": 4
+    },
+    {
+      "timestamp": "2027-01-02T01:00:00Z",
+      "value": 9582.26,
+      "samples": 4
+    },
+    {
+      "timestamp": "2027-01-02T02:00:00Z",
+      "value": 9716.2,
+      "samples": 4
+    },
+    {
+      "timestamp": "2027-01-02T03:00:00Z",
+      "value": 9832.65,
+      "samples": 4
+    },
+    {
+      "timestamp": "2027-01-02T04:00:00Z",
+      "value": 9768.44,
+      "samples": 4
+    },
+    {
+      "timestamp": "2027-01-02T05:00:00Z",
+      "value": 9850.5,
+      "samples": 4
     }
   ]
 }
